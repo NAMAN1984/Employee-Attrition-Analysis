@@ -1,0 +1,1471 @@
+EmployeeNumber,Attrition,Department,Gender,MonthlyIncome,YearsAtCompany,SalaryBand,TenureBand
+1,Yes,Sales,Female,5993,6,"5k–9,999",6–10 years
+2,No,Research & Development,Male,5130,10,"5k–9,999",6–10 years
+4,Yes,Research & Development,Male,2090,0,Under 5k,0–1 years
+5,No,Research & Development,Female,2909,8,Under 5k,6–10 years
+7,No,Research & Development,Male,3468,2,Under 5k,2–3 years
+8,No,Research & Development,Male,3068,7,Under 5k,6–10 years
+10,No,Research & Development,Female,2670,1,Under 5k,0–1 years
+11,No,Research & Development,Male,2693,1,Under 5k,0–1 years
+12,No,Research & Development,Male,9526,9,"5k–9,999",6–10 years
+13,No,Research & Development,Male,5237,7,"5k–9,999",6–10 years
+14,No,Research & Development,Male,2426,5,Under 5k,4–5 years
+15,No,Research & Development,Female,4193,9,Under 5k,6–10 years
+16,No,Research & Development,Male,2911,5,Under 5k,4–5 years
+18,No,Research & Development,Male,2661,2,Under 5k,2–3 years
+19,Yes,Research & Development,Male,2028,4,Under 5k,4–5 years
+20,No,Research & Development,Female,9980,10,"5k–9,999",6–10 years
+21,No,Research & Development,Male,3298,6,Under 5k,6–10 years
+22,No,Research & Development,Male,2935,1,Under 5k,0–1 years
+23,No,Sales,Female,15427,25,10k+,11+ years
+24,No,Research & Development,Male,3944,3,Under 5k,2–3 years
+26,No,Research & Development,Female,4011,4,Under 5k,4–5 years
+27,Yes,Sales,Male,3407,5,Under 5k,4–5 years
+28,No,Research & Development,Female,11994,12,10k+,11+ years
+30,No,Research & Development,Male,1232,0,Under 5k,0–1 years
+31,Yes,Research & Development,Male,2960,4,Under 5k,4–5 years
+32,No,Research & Development,Female,19094,14,10k+,11+ years
+33,Yes,Research & Development,Female,3919,10,Under 5k,6–10 years
+35,No,Sales,Male,6825,9,"5k–9,999",6–10 years
+36,No,Research & Development,Female,10248,22,10k+,11+ years
+38,No,Sales,Female,18947,2,10k+,2–3 years
+39,No,Research & Development,Male,2496,1,Under 5k,0–1 years
+40,No,Research & Development,Male,6465,4,"5k–9,999",4–5 years
+41,No,Research & Development,Male,2206,10,Under 5k,6–10 years
+42,Yes,Sales,Male,2086,1,Under 5k,0–1 years
+45,Yes,Research & Development,Male,2293,2,Under 5k,2–3 years
+46,No,Research & Development,Female,2645,5,Under 5k,4–5 years
+47,Yes,Sales,Male,2683,3,Under 5k,2–3 years
+49,No,Sales,Female,2014,2,Under 5k,2–3 years
+51,No,Research & Development,Female,3419,1,Under 5k,0–1 years
+52,No,Sales,Female,5376,5,"5k–9,999",4–5 years
+53,No,Research & Development,Male,1951,1,Under 5k,0–1 years
+54,No,Research & Development,Female,2341,1,Under 5k,0–1 years
+55,Yes,Research & Development,Male,2293,1,Under 5k,0–1 years
+56,No,Sales,Male,8726,9,"5k–9,999",6–10 years
+57,No,Research & Development,Female,4011,12,Under 5k,11+ years
+58,Yes,Research & Development,Female,19545,22,10k+,11+ years
+60,No,Sales,Male,4568,9,Under 5k,6–10 years
+61,No,Research & Development,Male,3022,1,Under 5k,0–1 years
+62,No,Sales,Male,5772,9,"5k–9,999",6–10 years
+63,No,Research & Development,Male,2269,1,Under 5k,0–1 years
+64,Yes,Research & Development,Male,5381,1,"5k–9,999",0–1 years
+65,Yes,Research & Development,Male,3441,2,Under 5k,2–3 years
+68,No,Sales,Female,5454,4,"5k–9,999",4–5 years
+70,No,Research & Development,Male,9884,4,"5k–9,999",4–5 years
+72,No,Sales,Female,4157,2,Under 5k,2–3 years
+73,No,Research & Development,Female,13458,15,10k+,11+ years
+74,No,Sales,Male,9069,9,"5k–9,999",6–10 years
+75,No,Research & Development,Female,4014,2,Under 5k,2–3 years
+76,No,Research & Development,Male,5915,7,"5k–9,999",6–10 years
+77,No,Research & Development,Male,5993,7,"5k–9,999",6–10 years
+78,No,Research & Development,Male,6162,9,"5k–9,999",6–10 years
+79,No,Research & Development,Female,2406,10,Under 5k,6–10 years
+80,No,Research & Development,Female,18740,27,10k+,11+ years
+81,No,Sales,Female,7637,21,"5k–9,999",11+ years
+83,No,Research & Development,Female,10096,17,10k+,11+ years
+84,No,Research & Development,Female,14756,5,10k+,4–5 years
+85,No,Research & Development,Male,6499,6,"5k–9,999",6–10 years
+86,No,Research & Development,Male,9724,1,"5k–9,999",0–1 years
+88,No,Research & Development,Male,2194,3,Under 5k,2–3 years
+90,Yes,Research & Development,Male,3388,1,Under 5k,0–1 years
+91,No,Sales,Female,5473,4,"5k–9,999",4–5 years
+94,No,Research & Development,Male,2703,5,Under 5k,4–5 years
+95,No,Research & Development,Male,2501,1,Under 5k,0–1 years
+96,No,Research & Development,Male,6220,10,"5k–9,999",6–10 years
+97,No,Research & Development,Female,3038,1,Under 5k,0–1 years
+98,No,Research & Development,Female,4424,11,Under 5k,11+ years
+100,No,Sales,Male,4312,15,Under 5k,11+ years
+101,No,Research & Development,Male,13245,0,10k+,0–1 years
+102,No,Research & Development,Male,13664,5,10k+,4–5 years
+103,No,Human Resources,Male,5021,4,"5k–9,999",4–5 years
+104,No,Research & Development,Male,5126,10,"5k–9,999",6–10 years
+105,No,Research & Development,Male,2859,6,Under 5k,6–10 years
+106,No,Sales,Male,10239,1,10k+,0–1 years
+107,No,Research & Development,Female,5329,13,"5k–9,999",11+ years
+110,No,Research & Development,Male,4325,5,Under 5k,4–5 years
+112,No,Research & Development,Male,7260,6,"5k–9,999",6–10 years
+113,No,Sales,Male,2322,0,Under 5k,0–1 years
+116,No,Research & Development,Male,2075,4,Under 5k,4–5 years
+117,No,Research & Development,Male,4152,11,Under 5k,11+ years
+118,Yes,Sales,Male,9619,9,"5k–9,999",6–10 years
+119,No,Research & Development,Male,13503,22,10k+,11+ years
+120,No,Sales,Male,5441,10,"5k–9,999",6–10 years
+121,No,Sales,Female,5209,11,"5k–9,999",11+ years
+124,No,Research & Development,Male,10673,10,10k+,6–10 years
+125,No,Sales,Male,5010,11,"5k–9,999",11+ years
+126,No,Research & Development,Female,13549,4,10k+,4–5 years
+128,No,Sales,Female,4999,3,Under 5k,2–3 years
+129,No,Sales,Male,4221,5,Under 5k,4–5 years
+131,No,Sales,Male,13872,37,10k+,11+ years
+132,No,Research & Development,Male,2042,3,Under 5k,2–3 years
+133,Yes,Human Resources,Male,2073,3,Under 5k,2–3 years
+134,No,Research & Development,Male,2956,1,Under 5k,0–1 years
+137,Yes,Research & Development,Female,2926,1,Under 5k,0–1 years
+138,No,Research & Development,Female,4809,16,Under 5k,11+ years
+139,No,Research & Development,Male,5163,1,"5k–9,999",0–1 years
+140,No,Human Resources,Female,18844,3,10k+,2–3 years
+141,No,Research & Development,Female,18172,8,10k+,6–10 years
+142,Yes,Sales,Male,5744,6,"5k–9,999",6–10 years
+143,No,Research & Development,Male,2889,2,Under 5k,2–3 years
+144,No,Research & Development,Female,2871,0,Under 5k,0–1 years
+145,No,Research & Development,Female,7484,13,"5k–9,999",11+ years
+147,Yes,Research & Development,Male,6074,9,"5k–9,999",6–10 years
+148,No,Human Resources,Female,17328,5,10k+,4–5 years
+150,No,Research & Development,Male,2774,5,Under 5k,4–5 years
+151,No,Research & Development,Female,4505,1,Under 5k,0–1 years
+152,No,Sales,Male,7428,5,"5k–9,999",4–5 years
+153,No,Research & Development,Female,11631,11,10k+,11+ years
+154,No,Sales,Female,9738,9,"5k–9,999",6–10 years
+155,No,Research & Development,Female,2835,1,Under 5k,0–1 years
+158,No,Sales,Male,16959,25,10k+,11+ years
+159,No,Research & Development,Male,2613,10,Under 5k,6–10 years
+160,No,Sales,Male,6146,7,"5k–9,999",6–10 years
+161,Yes,Research & Development,Female,4963,5,Under 5k,4–5 years
+162,No,Research & Development,Male,19537,20,10k+,11+ years
+163,Yes,Sales,Male,6172,7,"5k–9,999",6–10 years
+164,No,Research & Development,Female,2368,5,Under 5k,4–5 years
+165,Yes,Research & Development,Female,10312,40,10k+,11+ years
+167,Yes,Sales,Male,1675,0,Under 5k,0–1 years
+169,No,Research & Development,Male,2523,2,Under 5k,2–3 years
+170,No,Research & Development,Female,6567,15,"5k–9,999",11+ years
+171,No,Research & Development,Female,4739,3,Under 5k,2–3 years
+174,No,Sales,Female,9208,2,"5k–9,999",2–3 years
+175,Yes,Sales,Female,4559,2,Under 5k,2–3 years
+176,No,Sales,Male,8189,9,"5k–9,999",6–10 years
+177,No,Human Resources,Female,2942,8,Under 5k,6–10 years
+178,No,Research & Development,Male,4941,3,Under 5k,2–3 years
+179,Yes,Research & Development,Male,10650,4,10k+,4–5 years
+182,No,Sales,Female,5902,15,"5k–9,999",11+ years
+183,No,Sales,Male,8639,2,"5k–9,999",2–3 years
+184,No,Human Resources,Male,6347,11,"5k–9,999",11+ years
+190,Yes,Research & Development,Female,4200,5,Under 5k,4–5 years
+192,No,Research & Development,Male,3452,6,Under 5k,6–10 years
+193,No,Research & Development,Female,4317,3,Under 5k,2–3 years
+194,No,Research & Development,Female,2632,5,Under 5k,4–5 years
+195,No,Sales,Male,4668,8,Under 5k,6–10 years
+197,No,Research & Development,Female,3204,3,Under 5k,2–3 years
+198,No,Research & Development,Male,2720,5,Under 5k,4–5 years
+199,No,Research & Development,Male,17181,7,10k+,6–10 years
+200,No,Research & Development,Male,2238,5,Under 5k,4–5 years
+201,No,Research & Development,Female,1483,1,Under 5k,0–1 years
+202,No,Research & Development,Female,5605,20,"5k–9,999",11+ years
+204,No,Sales,Male,7295,10,"5k–9,999",6–10 years
+205,No,Sales,Male,2306,7,Under 5k,6–10 years
+206,No,Research & Development,Male,2348,17,Under 5k,11+ years
+207,No,Sales,Female,8998,9,"5k–9,999",6–10 years
+208,No,Research & Development,Male,4319,10,Under 5k,6–10 years
+211,No,Research & Development,Male,6132,1,"5k–9,999",0–1 years
+214,No,Research & Development,Female,3346,1,Under 5k,0–1 years
+215,No,Sales,Male,10855,12,10k+,11+ years
+216,No,Sales,Female,2231,4,Under 5k,4–5 years
+217,No,Research & Development,Male,2323,2,Under 5k,2–3 years
+218,No,Research & Development,Male,2024,2,Under 5k,2–3 years
+221,No,Research & Development,Male,2713,5,Under 5k,4–5 years
+223,No,Research & Development,Male,9439,5,"5k–9,999",4–5 years
+224,No,Research & Development,Male,2566,1,Under 5k,0–1 years
+226,No,Research & Development,Female,19926,5,10k+,4–5 years
+227,No,Research & Development,Male,2451,9,Under 5k,6–10 years
+228,No,Sales,Female,9419,10,"5k–9,999",6–10 years
+230,No,Sales,Female,8686,8,"5k–9,999",6–10 years
+231,No,Research & Development,Male,3038,5,Under 5k,4–5 years
+233,No,Research & Development,Male,3058,5,Under 5k,4–5 years
+235,Yes,Sales,Female,2325,0,Under 5k,0–1 years
+238,No,Research & Development,Male,2088,8,Under 5k,6–10 years
+239,No,Research & Development,Male,3072,12,Under 5k,11+ years
+240,No,Sales,Female,5006,5,"5k–9,999",4–5 years
+241,No,Research & Development,Female,4257,2,Under 5k,2–3 years
+242,No,Research & Development,Male,2500,3,Under 5k,2–3 years
+243,Yes,Research & Development,Male,1102,1,Under 5k,0–1 years
+244,No,Sales,Female,10453,24,10k+,11+ years
+245,No,Research & Development,Female,2288,2,Under 5k,2–3 years
+246,No,Research & Development,Female,3929,4,Under 5k,4–5 years
+247,No,Research & Development,Female,2311,3,Under 5k,2–3 years
+248,Yes,Sales,Female,3140,4,Under 5k,4–5 years
+249,No,Research & Development,Male,3690,3,Under 5k,2–3 years
+250,No,Research & Development,Female,4450,4,Under 5k,4–5 years
+252,No,Research & Development,Female,2756,8,Under 5k,6–10 years
+253,No,Research & Development,Female,19033,20,10k+,11+ years
+254,No,Research & Development,Male,18722,24,10k+,11+ years
+256,No,Research & Development,Male,9547,10,"5k–9,999",6–10 years
+258,No,Research & Development,Female,13734,7,10k+,6–10 years
+259,No,Research & Development,Male,19999,33,10k+,11+ years
+260,No,Research & Development,Female,2279,7,Under 5k,6–10 years
+261,Yes,Research & Development,Male,5916,1,"5k–9,999",0–1 years
+262,No,Research & Development,Male,2089,5,Under 5k,4–5 years
+264,No,Research & Development,Male,16792,20,10k+,11+ years
+267,No,Research & Development,Male,3564,8,Under 5k,6–10 years
+269,No,Research & Development,Female,4425,6,Under 5k,6–10 years
+270,No,Research & Development,Female,5265,5,"5k–9,999",4–5 years
+271,No,Research & Development,Male,6553,1,"5k–9,999",0–1 years
+273,No,Research & Development,Male,6261,7,"5k–9,999",6–10 years
+274,No,Research & Development,Male,4298,2,Under 5k,2–3 years
+275,No,Research & Development,Male,6804,7,"5k–9,999",6–10 years
+277,No,Research & Development,Male,3815,5,Under 5k,4–5 years
+281,No,Research & Development,Male,2741,7,Under 5k,6–10 years
+282,Yes,Research & Development,Male,6673,1,"5k–9,999",0–1 years
+283,Yes,Sales,Female,7639,10,"5k–9,999",6–10 years
+284,No,Research & Development,Male,2328,4,Under 5k,4–5 years
+286,No,Research & Development,Female,2153,8,Under 5k,6–10 years
+287,No,Research & Development,Male,4876,3,Under 5k,2–3 years
+288,No,Research & Development,Male,9396,4,"5k–9,999",4–5 years
+291,Yes,Sales,Male,10400,14,10k+,11+ years
+292,No,Research & Development,Male,8474,11,"5k–9,999",11+ years
+293,No,Sales,Female,9981,7,"5k–9,999",6–10 years
+296,No,Research & Development,Male,12490,10,10k+,6–10 years
+297,Yes,Research & Development,Female,2657,5,Under 5k,4–5 years
+298,No,Sales,Female,13591,1,10k+,0–1 years
+299,Yes,Sales,Female,6696,6,"5k–9,999",6–10 years
+300,Yes,Research & Development,Male,2058,6,Under 5k,6–10 years
+302,No,Sales,Female,8865,19,"5k–9,999",11+ years
+303,No,Sales,Female,5940,6,"5k–9,999",6–10 years
+304,No,Research & Development,Male,5914,13,"5k–9,999",11+ years
+305,No,Research & Development,Female,2622,3,Under 5k,2–3 years
+306,No,Research & Development,Male,12185,10,10k+,6–10 years
+307,No,Sales,Male,10609,16,10k+,11+ years
+308,No,Research & Development,Male,4345,5,Under 5k,4–5 years
+309,No,Research & Development,Male,2177,1,Under 5k,0–1 years
+311,No,Sales,Male,2793,9,Under 5k,6–10 years
+312,No,Sales,Female,7918,11,"5k–9,999",11+ years
+314,No,Sales,Female,8789,10,"5k–9,999",6–10 years
+315,Yes,Research & Development,Male,2389,4,Under 5k,4–5 years
+316,No,Research & Development,Female,3212,2,Under 5k,2–3 years
+319,No,Research & Development,Male,19232,22,10k+,11+ years
+321,No,Human Resources,Male,2267,2,Under 5k,2–3 years
+323,No,Sales,Female,19517,7,10k+,6–10 years
+325,Yes,Research & Development,Male,2436,5,Under 5k,4–5 years
+327,No,Sales,Female,16064,17,10k+,11+ years
+328,Yes,Research & Development,Female,2707,9,Under 5k,6–10 years
+329,No,Sales,Male,19068,33,10k+,11+ years
+330,No,Sales,Female,3931,4,Under 5k,4–5 years
+331,Yes,Research & Development,Male,3730,3,Under 5k,2–3 years
+332,No,Research & Development,Female,2232,3,Under 5k,2–3 years
+333,No,Sales,Male,4465,3,Under 5k,2–3 years
+334,No,Research & Development,Male,3072,1,Under 5k,0–1 years
+335,No,Research & Development,Male,3319,9,Under 5k,6–10 years
+336,No,Research & Development,Male,19202,24,10k+,11+ years
+337,No,Research & Development,Male,13675,2,10k+,2–3 years
+338,No,Research & Development,Female,2911,2,Under 5k,2–3 years
+339,No,Research & Development,Male,5957,11,"5k–9,999",11+ years
+340,No,Research & Development,Female,3920,3,Under 5k,2–3 years
+341,No,Research & Development,Male,6434,3,"5k–9,999",2–3 years
+342,Yes,Research & Development,Male,10048,1,10k+,0–1 years
+343,No,Research & Development,Female,10938,19,10k+,11+ years
+346,No,Research & Development,Male,2340,6,Under 5k,6–10 years
+347,No,Research & Development,Female,6545,3,"5k–9,999",2–3 years
+349,No,Sales,Male,6931,3,"5k–9,999",2–3 years
+350,No,Research & Development,Female,4898,4,Under 5k,4–5 years
+351,No,Research & Development,Female,2593,9,Under 5k,6–10 years
+352,No,Research & Development,Male,19436,21,10k+,11+ years
+353,No,Research & Development,Male,2723,1,Under 5k,0–1 years
+355,Yes,Research & Development,Male,3479,5,Under 5k,4–5 years
+359,No,Research & Development,Male,2794,5,Under 5k,4–5 years
+361,No,Sales,Male,5249,8,"5k–9,999",6–10 years
+362,No,Research & Development,Male,2176,6,Under 5k,6–10 years
+363,No,Sales,Female,16872,7,10k+,6–10 years
+364,Yes,Research & Development,Male,3485,0,Under 5k,0–1 years
+366,No,Sales,Male,6644,0,"5k–9,999",0–1 years
+367,No,Research & Development,Male,5582,9,"5k–9,999",6–10 years
+369,No,Research & Development,Male,4000,6,Under 5k,6–10 years
+372,No,Research & Development,Male,13496,20,10k+,11+ years
+373,No,Research & Development,Male,3210,15,Under 5k,11+ years
+374,No,Research & Development,Male,19045,36,10k+,11+ years
+376,Yes,Research & Development,Male,11849,10,10k+,6–10 years
+377,No,Research & Development,Male,2070,5,Under 5k,4–5 years
+378,No,Sales,Male,6502,5,"5k–9,999",4–5 years
+379,No,Research & Development,Male,3230,3,Under 5k,2–3 years
+380,No,Research & Development,Female,13603,5,10k+,4–5 years
+381,No,Research & Development,Female,11996,7,10k+,6–10 years
+382,No,Sales,Female,5605,8,"5k–9,999",6–10 years
+384,No,Research & Development,Female,6397,6,"5k–9,999",6–10 years
+385,No,Research & Development,Male,19144,10,10k+,6–10 years
+386,No,Research & Development,Male,17584,5,10k+,4–5 years
+387,No,Sales,Male,4907,20,Under 5k,11+ years
+388,No,Sales,Male,4554,10,Under 5k,6–10 years
+389,No,Research & Development,Male,5415,10,"5k–9,999",6–10 years
+390,No,Research & Development,Male,4741,5,Under 5k,4–5 years
+391,No,Research & Development,Female,2115,17,Under 5k,11+ years
+392,Yes,Research & Development,Male,3161,1,Under 5k,0–1 years
+393,No,Research & Development,Male,5745,2,"5k–9,999",2–3 years
+394,Yes,Research & Development,Male,2373,3,Under 5k,2–3 years
+395,No,Research & Development,Female,3310,5,Under 5k,4–5 years
+396,No,Research & Development,Female,18665,3,10k+,2–3 years
+397,No,Research & Development,Male,4485,8,Under 5k,6–10 years
+399,No,Sales,Female,2789,2,Under 5k,2–3 years
+401,Yes,Sales,Male,5828,8,"5k–9,999",6–10 years
+403,No,Research & Development,Male,2326,4,Under 5k,4–5 years
+404,No,Sales,Female,13525,20,10k+,11+ years
+405,Yes,Research & Development,Male,1420,0,Under 5k,0–1 years
+406,No,Sales,Male,8020,11,"5k–9,999",11+ years
+407,No,Research & Development,Male,3688,1,Under 5k,0–1 years
+408,No,Research & Development,Male,5482,4,"5k–9,999",4–5 years
+410,No,Sales,Male,16015,22,10k+,11+ years
+411,No,Sales,Female,1200,0,Under 5k,0–1 years
+412,No,Research & Development,Male,5661,8,"5k–9,999",6–10 years
+416,No,Sales,Male,6929,8,"5k–9,999",6–10 years
+417,No,Research & Development,Male,9613,18,"5k–9,999",11+ years
+419,No,Research & Development,Female,5674,9,"5k–9,999",6–10 years
+420,No,Sales,Male,5484,13,"5k–9,999",11+ years
+421,No,Research & Development,Female,12061,10,10k+,6–10 years
+422,No,Research & Development,Male,5660,5,"5k–9,999",4–5 years
+423,No,Research & Development,Male,4821,5,Under 5k,4–5 years
+424,No,Human Resources,Male,6410,2,"5k–9,999",2–3 years
+425,No,Research & Development,Male,5210,24,"5k–9,999",11+ years
+426,No,Research & Development,Male,2695,2,Under 5k,2–3 years
+428,No,Research & Development,Female,11878,10,10k+,6–10 years
+429,No,Research & Development,Male,17068,21,10k+,11+ years
+430,No,Research & Development,Female,2455,8,Under 5k,6–10 years
+431,No,Research & Development,Female,13964,7,10k+,6–10 years
+433,Yes,Research & Development,Male,4941,8,Under 5k,6–10 years
+434,No,Research & Development,Female,2478,4,Under 5k,4–5 years
+436,No,Sales,Female,5228,13,"5k–9,999",11+ years
+437,No,Sales,Male,4478,5,Under 5k,4–5 years
+438,No,Sales,Male,7547,7,"5k–9,999",6–10 years
+439,No,Research & Development,Female,5055,7,"5k–9,999",6–10 years
+440,Yes,Research & Development,Male,3464,3,Under 5k,2–3 years
+441,No,Research & Development,Female,5775,10,"5k–9,999",6–10 years
+442,No,Research & Development,Female,8943,10,"5k–9,999",6–10 years
+444,No,Research & Development,Male,19272,21,10k+,11+ years
+445,Yes,Sales,Female,5238,1,"5k–9,999",0–1 years
+446,No,Sales,Male,4682,7,Under 5k,6–10 years
+447,No,Research & Development,Male,18300,3,10k+,2–3 years
+448,No,Research & Development,Female,5257,9,"5k–9,999",6–10 years
+449,No,Sales,Male,6349,5,"5k–9,999",4–5 years
+450,No,Research & Development,Female,4869,4,Under 5k,4–5 years
+451,No,Research & Development,Female,9985,1,"5k–9,999",0–1 years
+452,No,Research & Development,Male,3697,10,Under 5k,6–10 years
+453,No,Sales,Male,7457,4,"5k–9,999",4–5 years
+454,Yes,Research & Development,Male,2119,7,Under 5k,6–10 years
+455,No,Research & Development,Male,3983,3,Under 5k,2–3 years
+456,No,Sales,Female,6118,10,"5k–9,999",6–10 years
+458,No,Sales,Female,6214,8,"5k–9,999",6–10 years
+460,No,Research & Development,Male,6347,6,"5k–9,999",6–10 years
+461,No,Research & Development,Male,11510,11,10k+,11+ years
+462,No,Research & Development,Female,7143,11,"5k–9,999",11+ years
+463,No,Sales,Female,8268,7,"5k–9,999",6–10 years
+464,No,Research & Development,Male,8095,16,"5k–9,999",11+ years
+465,No,Research & Development,Male,2904,4,Under 5k,4–5 years
+466,No,Research & Development,Male,6032,5,"5k–9,999",4–5 years
+467,No,Sales,Male,2976,0,Under 5k,0–1 years
+468,No,Research & Development,Female,15992,1,10k+,0–1 years
+469,No,Sales,Male,4649,4,Under 5k,4–5 years
+470,No,Human Resources,Male,2696,3,Under 5k,2–3 years
+471,No,Research & Development,Female,2370,8,Under 5k,6–10 years
+473,No,Sales,Female,12504,0,10k+,0–1 years
+474,No,Research & Development,Male,5974,7,"5k–9,999",6–10 years
+475,No,Sales,Female,4736,2,Under 5k,2–3 years
+476,No,Sales,Male,5296,8,"5k–9,999",6–10 years
+477,No,Research & Development,Male,6781,1,"5k–9,999",0–1 years
+478,Yes,Sales,Female,2174,3,Under 5k,2–3 years
+479,No,Sales,Female,6653,1,"5k–9,999",0–1 years
+481,No,Sales,Male,9699,13,"5k–9,999",11+ years
+482,No,Research & Development,Male,6755,3,"5k–9,999",2–3 years
+483,No,Research & Development,Female,2213,7,Under 5k,6–10 years
+484,No,Sales,Male,2610,3,Under 5k,2–3 years
+485,Yes,Sales,Female,2851,1,Under 5k,0–1 years
+486,No,Research & Development,Female,3452,5,Under 5k,4–5 years
+487,No,Research & Development,Female,5258,1,"5k–9,999",0–1 years
+488,Yes,Sales,Male,9355,8,"5k–9,999",6–10 years
+491,No,Research & Development,Male,10496,4,10k+,4–5 years
+492,Yes,Sales,Male,6380,6,"5k–9,999",6–10 years
+493,No,Research & Development,Male,2657,2,Under 5k,2–3 years
+494,Yes,Sales,Female,2716,1,Under 5k,0–1 years
+495,No,Research & Development,Male,2201,3,Under 5k,2–3 years
+496,No,Research & Development,Male,6540,1,"5k–9,999",0–1 years
+497,No,Research & Development,Male,3816,5,Under 5k,4–5 years
+498,No,Sales,Male,5253,7,"5k–9,999",6–10 years
+499,No,Research & Development,Male,10965,5,10k+,4–5 years
+500,No,Sales,Female,4936,7,Under 5k,6–10 years
+501,No,Research & Development,Female,2543,2,Under 5k,2–3 years
+502,Yes,Sales,Male,5304,5,"5k–9,999",4–5 years
+505,No,Research & Development,Female,16659,5,10k+,4–5 years
+507,No,Sales,Female,4260,5,Under 5k,4–5 years
+508,No,Sales,Male,2476,1,Under 5k,0–1 years
+510,Yes,Research & Development,Male,3102,6,Under 5k,6–10 years
+511,No,Research & Development,Female,2244,2,Under 5k,2–3 years
+513,No,Sales,Male,7596,10,"5k–9,999",6–10 years
+514,Yes,Research & Development,Male,2285,1,Under 5k,0–1 years
+515,No,Research & Development,Female,3034,18,Under 5k,11+ years
+516,No,Sales,Female,5715,5,"5k–9,999",4–5 years
+517,No,Research & Development,Female,2576,5,Under 5k,4–5 years
+518,No,Research & Development,Male,4197,1,Under 5k,0–1 years
+520,No,Research & Development,Male,14336,25,10k+,11+ years
+521,No,Research & Development,Female,3448,1,Under 5k,0–1 years
+522,No,Research & Development,Male,19406,4,10k+,4–5 years
+523,No,Sales,Female,6538,3,"5k–9,999",2–3 years
+524,No,Research & Development,Female,4306,13,Under 5k,11+ years
+525,No,Research & Development,Male,2258,3,Under 5k,2–3 years
+526,No,Research & Development,Female,4522,5,Under 5k,4–5 years
+527,No,Sales,Female,4487,5,Under 5k,4–5 years
+529,No,Research & Development,Female,4449,13,Under 5k,11+ years
+530,No,Research & Development,Male,2218,4,Under 5k,4–5 years
+531,No,Research & Development,Male,19197,21,10k+,11+ years
+532,No,Sales,Female,13212,7,10k+,6–10 years
+533,No,Sales,Female,6577,5,"5k–9,999",4–5 years
+534,No,Sales,Male,8392,10,"5k–9,999",6–10 years
+536,No,Research & Development,Male,4558,10,Under 5k,6–10 years
+538,Yes,Research & Development,Male,4031,2,Under 5k,2–3 years
+543,No,Research & Development,Male,7969,5,"5k–9,999",4–5 years
+544,No,Research & Development,Male,2654,2,Under 5k,2–3 years
+546,No,Research & Development,Female,16555,5,10k+,4–5 years
+547,No,Research & Development,Female,4556,5,Under 5k,4–5 years
+548,No,Research & Development,Female,6091,5,"5k–9,999",4–5 years
+549,No,Research & Development,Female,19566,29,10k+,11+ years
+550,No,Research & Development,Female,4810,10,Under 5k,6–10 years
+551,No,Research & Development,Female,4523,6,Under 5k,6–10 years
+554,Yes,Sales,Female,3202,5,Under 5k,4–5 years
+555,Yes,Sales,Female,2351,2,Under 5k,2–3 years
+556,No,Research & Development,Male,1702,1,Under 5k,0–1 years
+558,No,Sales,Female,18041,20,10k+,11+ years
+560,No,Research & Development,Female,2886,3,Under 5k,2–3 years
+562,No,Research & Development,Male,2097,5,Under 5k,4–5 years
+564,No,Research & Development,Male,11935,10,10k+,6–10 years
+565,Yes,Research & Development,Female,2546,2,Under 5k,2–3 years
+566,Yes,Human Resources,Male,2564,1,Under 5k,0–1 years
+567,No,Sales,Female,8412,9,"5k–9,999",6–10 years
+568,No,Sales,Male,14118,1,10k+,0–1 years
+569,No,Research & Development,Male,17046,27,10k+,11+ years
+571,No,Research & Development,Female,2564,11,Under 5k,11+ years
+573,No,Sales,Female,10266,18,10k+,11+ years
+574,No,Research & Development,Female,5070,5,"5k–9,999",4–5 years
+575,No,Research & Development,Male,17861,3,10k+,2–3 years
+577,No,Research & Development,Male,4230,5,Under 5k,4–5 years
+578,No,Research & Development,Female,3780,1,Under 5k,0–1 years
+579,No,Research & Development,Male,2768,7,Under 5k,6–10 years
+580,No,Sales,Female,9071,3,"5k–9,999",2–3 years
+581,No,Research & Development,Male,10648,13,10k+,11+ years
+582,Yes,Research & Development,Male,13610,7,10k+,6–10 years
+584,Yes,Research & Development,Male,3408,4,Under 5k,4–5 years
+585,No,Sales,Male,2983,3,Under 5k,2–3 years
+586,No,Research & Development,Male,7632,8,"5k–9,999",6–10 years
+587,Yes,Research & Development,Male,9824,1,"5k–9,999",0–1 years
+590,Yes,Human Resources,Female,9950,3,"5k–9,999",2–3 years
+591,No,Research & Development,Male,2093,2,Under 5k,2–3 years
+592,No,Sales,Male,9980,10,"5k–9,999",6–10 years
+593,Yes,Research & Development,Male,3894,2,Under 5k,2–3 years
+595,No,Sales,Female,4051,9,Under 5k,6–10 years
+597,No,Sales,Female,16835,10,10k+,6–10 years
+599,No,Sales,Male,6230,14,"5k–9,999",11+ years
+600,No,Sales,Male,4717,11,Under 5k,11+ years
+601,No,Research & Development,Female,13237,20,10k+,11+ years
+602,No,Research & Development,Female,3755,8,Under 5k,6–10 years
+604,No,Sales,Male,6582,6,"5k–9,999",6–10 years
+605,No,Research & Development,Male,7406,10,"5k–9,999",6–10 years
+606,No,Sales,Male,4805,8,Under 5k,6–10 years
+608,Yes,Human Resources,Female,2741,7,Under 5k,6–10 years
+611,No,Research & Development,Male,4262,3,Under 5k,2–3 years
+612,No,Research & Development,Female,16184,6,10k+,6–10 years
+613,No,Sales,Male,11557,5,10k+,4–5 years
+614,Yes,Sales,Male,1878,0,Under 5k,0–1 years
+615,No,Sales,Male,10932,1,10k+,0–1 years
+616,No,Research & Development,Female,6811,8,"5k–9,999",6–10 years
+618,No,Sales,Male,4306,0,Under 5k,0–1 years
+620,No,Sales,Female,4859,5,Under 5k,4–5 years
+621,No,Sales,Male,5337,10,"5k–9,999",6–10 years
+622,Yes,Research & Development,Male,2340,1,Under 5k,0–1 years
+623,No,Research & Development,Female,7491,6,"5k–9,999",6–10 years
+624,No,Research & Development,Female,10527,2,10k+,2–3 years
+625,No,Sales,Female,16595,18,10k+,11+ years
+626,No,Sales,Male,8834,9,"5k–9,999",6–10 years
+630,No,Research & Development,Male,5577,10,"5k–9,999",6–10 years
+631,Yes,Sales,Male,4707,4,Under 5k,4–5 years
+632,No,Sales,Male,2400,2,Under 5k,2–3 years
+634,No,Research & Development,Female,9824,1,"5k–9,999",0–1 years
+635,No,Research & Development,Female,6447,6,"5k–9,999",6–10 years
+638,No,Research & Development,Male,19502,31,10k+,11+ years
+639,No,Research & Development,Male,2725,6,Under 5k,6–10 years
+641,No,Sales,Male,6272,5,"5k–9,999",4–5 years
+643,No,Research & Development,Male,2127,1,Under 5k,0–1 years
+644,No,Human Resources,Male,18200,32,10k+,11+ years
+645,No,Sales,Male,2096,7,Under 5k,6–10 years
+647,Yes,Research & Development,Female,2886,6,Under 5k,6–10 years
+648,Yes,Sales,Male,2033,1,Under 5k,0–1 years
+649,No,Research & Development,Male,3622,6,Under 5k,6–10 years
+650,Yes,Sales,Male,4233,3,Under 5k,2–3 years
+652,No,Research & Development,Male,3681,3,Under 5k,2–3 years
+653,No,Sales,Male,5460,7,"5k–9,999",6–10 years
+655,No,Research & Development,Female,2187,5,Under 5k,4–5 years
+656,No,Sales,Male,9602,3,"5k–9,999",2–3 years
+657,No,Research & Development,Female,2836,1,Under 5k,0–1 years
+659,No,Research & Development,Female,4089,10,Under 5k,6–10 years
+661,No,Research & Development,Male,16627,1,10k+,0–1 years
+662,No,Research & Development,Female,2619,0,Under 5k,0–1 years
+663,No,Research & Development,Male,5679,8,"5k–9,999",6–10 years
+664,No,Research & Development,Female,15402,3,10k+,2–3 years
+665,No,Human Resources,Female,5985,2,"5k–9,999",2–3 years
+666,No,Sales,Female,2579,8,Under 5k,6–10 years
+667,Yes,Sales,Male,3041,4,Under 5k,4–5 years
+669,No,Sales,Male,3447,3,Under 5k,2–3 years
+671,No,Research & Development,Male,19513,2,10k+,2–3 years
+675,No,Research & Development,Male,2773,2,Under 5k,2–3 years
+677,No,Sales,Male,7104,5,"5k–9,999",4–5 years
+679,No,Research & Development,Female,6322,6,"5k–9,999",6–10 years
+680,No,Research & Development,Female,2083,1,Under 5k,0–1 years
+682,No,Sales,Female,8381,14,"5k–9,999",11+ years
+683,No,Research & Development,Male,2691,10,Under 5k,6–10 years
+684,Yes,Sales,Female,4286,1,Under 5k,0–1 years
+686,No,Research & Development,Female,2659,3,Under 5k,2–3 years
+689,No,Research & Development,Male,9434,10,"5k–9,999",6–10 years
+690,No,Sales,Female,5561,6,"5k–9,999",6–10 years
+691,No,Research & Development,Male,6646,17,"5k–9,999",11+ years
+692,No,Research & Development,Male,7725,13,"5k–9,999",11+ years
+698,No,Human Resources,Male,10725,9,10k+,6–10 years
+699,No,Research & Development,Male,8847,3,"5k–9,999",2–3 years
+700,No,Research & Development,Male,2045,4,Under 5k,4–5 years
+701,Yes,Research & Development,Male,1009,1,Under 5k,0–1 years
+702,Yes,Research & Development,Male,3348,10,Under 5k,6–10 years
+704,No,Research & Development,Male,1281,1,Under 5k,0–1 years
+705,No,Research & Development,Male,2819,3,Under 5k,2–3 years
+707,No,Sales,Male,4851,3,Under 5k,2–3 years
+709,No,Sales,Female,4028,7,Under 5k,6–10 years
+710,No,Research & Development,Male,2720,10,Under 5k,6–10 years
+712,No,Sales,Male,8120,2,"5k–9,999",2–3 years
+714,No,Sales,Female,4647,6,Under 5k,6–10 years
+715,No,Research & Development,Male,4680,1,Under 5k,0–1 years
+716,No,Research & Development,Male,3221,20,Under 5k,11+ years
+717,No,Research & Development,Female,8621,8,"5k–9,999",6–10 years
+720,Yes,Sales,Female,4577,2,Under 5k,2–3 years
+721,No,Research & Development,Female,4553,20,Under 5k,11+ years
+722,No,Sales,Male,5396,10,"5k–9,999",6–10 years
+723,Yes,Sales,Male,6796,4,"5k–9,999",4–5 years
+724,No,Research & Development,Female,7625,9,"5k–9,999",6–10 years
+725,No,Research & Development,Female,7412,9,"5k–9,999",6–10 years
+727,No,Research & Development,Female,11159,7,10k+,6–10 years
+728,No,Sales,Male,4960,7,Under 5k,6–10 years
+729,No,Sales,Male,10475,18,10k+,11+ years
+730,No,Research & Development,Male,14814,5,10k+,4–5 years
+731,No,Human Resources,Male,19141,21,10k+,11+ years
+732,No,Sales,Male,5405,2,"5k–9,999",2–3 years
+733,No,Research & Development,Male,8793,9,"5k–9,999",6–10 years
+734,No,Human Resources,Male,19189,22,10k+,11+ years
+738,No,Sales,Male,3875,2,Under 5k,2–3 years
+741,Yes,Research & Development,Female,2216,7,Under 5k,6–10 years
+742,No,Research & Development,Female,11713,8,10k+,6–10 years
+743,No,Research & Development,Female,7861,1,"5k–9,999",0–1 years
+744,No,Research & Development,Male,3708,5,Under 5k,4–5 years
+746,No,Sales,Female,13770,22,10k+,11+ years
+747,No,Sales,Male,5304,8,"5k–9,999",6–10 years
+749,No,Sales,Male,2642,1,Under 5k,0–1 years
+752,Yes,Research & Development,Male,2759,2,Under 5k,2–3 years
+754,No,Sales,Male,6804,2,"5k–9,999",2–3 years
+757,No,Research & Development,Female,6142,5,"5k–9,999",4–5 years
+758,No,Research & Development,Male,2500,4,Under 5k,4–5 years
+760,No,Human Resources,Female,6389,8,"5k–9,999",6–10 years
+762,No,Research & Development,Male,11103,10,10k+,6–10 years
+763,No,Research & Development,Female,2342,4,Under 5k,4–5 years
+764,No,Research & Development,Female,6811,7,"5k–9,999",6–10 years
+766,No,Sales,Male,2297,2,Under 5k,2–3 years
+769,No,Research & Development,Male,2450,2,Under 5k,2–3 years
+771,No,Research & Development,Female,5093,1,"5k–9,999",0–1 years
+772,No,Research & Development,Male,5309,10,"5k–9,999",6–10 years
+773,No,Research & Development,Male,3057,1,Under 5k,0–1 years
+775,No,Research & Development,Female,5121,0,"5k–9,999",0–1 years
+776,No,Sales,Male,16856,34,10k+,11+ years
+780,Yes,Research & Development,Male,2686,10,Under 5k,6–10 years
+781,No,Sales,Female,6180,6,"5k–9,999",6–10 years
+783,No,Sales,Male,6632,8,"5k–9,999",6–10 years
+784,No,Research & Development,Male,3505,2,Under 5k,2–3 years
+785,Yes,Sales,Female,6397,5,"5k–9,999",4–5 years
+786,No,Sales,Male,6274,6,"5k–9,999",6–10 years
+787,Yes,Research & Development,Male,19859,5,10k+,4–5 years
+789,No,Sales,Male,7587,10,"5k–9,999",6–10 years
+791,No,Research & Development,Male,4258,4,Under 5k,4–5 years
+792,No,Research & Development,Female,4364,2,Under 5k,2–3 years
+793,No,Research & Development,Female,4335,8,Under 5k,6–10 years
+796,Yes,Sales,Male,5326,4,"5k–9,999",4–5 years
+797,No,Research & Development,Female,3280,4,Under 5k,4–5 years
+799,No,Research & Development,Female,5485,5,"5k–9,999",4–5 years
+800,No,Sales,Male,4342,4,Under 5k,4–5 years
+802,No,Research & Development,Female,2782,5,Under 5k,4–5 years
+803,No,Research & Development,Female,5980,15,"5k–9,999",11+ years
+804,No,Research & Development,Female,4381,6,Under 5k,6–10 years
+805,No,Sales,Female,2572,3,Under 5k,2–3 years
+806,No,Research & Development,Male,3833,2,Under 5k,2–3 years
+807,No,Research & Development,Female,4244,8,Under 5k,6–10 years
+808,No,Sales,Female,6500,3,"5k–9,999",2–3 years
+809,No,Research & Development,Male,18430,24,10k+,11+ years
+811,Yes,Research & Development,Male,1601,0,Under 5k,0–1 years
+812,No,Research & Development,Male,2694,1,Under 5k,0–1 years
+813,No,Research & Development,Female,3149,5,Under 5k,4–5 years
+815,No,Research & Development,Male,17639,4,10k+,4–5 years
+816,Yes,Research & Development,Female,2319,1,Under 5k,0–1 years
+817,No,Research & Development,Male,11691,13,10k+,11+ years
+819,Yes,Sales,Female,5324,3,"5k–9,999",2–3 years
+820,No,Research & Development,Female,16752,26,10k+,11+ years
+823,No,Research & Development,Female,5228,9,"5k–9,999",6–10 years
+824,No,Research & Development,Male,2700,10,Under 5k,6–10 years
+825,Yes,Research & Development,Male,19246,31,10k+,11+ years
+826,No,Research & Development,Female,2506,2,Under 5k,2–3 years
+827,No,Research & Development,Female,6062,4,"5k–9,999",4–5 years
+828,Yes,Research & Development,Male,4382,2,Under 5k,2–3 years
+829,No,Human Resources,Male,2143,5,Under 5k,4–5 years
+830,No,Research & Development,Female,6162,14,"5k–9,999",11+ years
+832,No,Research & Development,Male,5094,1,"5k–9,999",0–1 years
+833,No,Research & Development,Female,6877,0,"5k–9,999",0–1 years
+834,No,Research & Development,Female,2274,1,Under 5k,0–1 years
+836,No,Research & Development,Male,4434,9,Under 5k,6–10 years
+837,No,Research & Development,Male,6288,4,"5k–9,999",4–5 years
+838,No,Research & Development,Female,2553,5,Under 5k,4–5 years
+840,Yes,Sales,Female,7654,9,"5k–9,999",6–10 years
+842,Yes,Sales,Male,5160,9,"5k–9,999",6–10 years
+843,No,Research & Development,Male,17159,4,10k+,4–5 years
+844,No,Research & Development,Male,12808,9,10k+,6–10 years
+845,No,Research & Development,Male,10221,8,10k+,6–10 years
+846,No,Sales,Female,4779,8,Under 5k,6–10 years
+847,No,Human Resources,Male,3737,3,Under 5k,2–3 years
+848,Yes,Research & Development,Female,2366,8,Under 5k,6–10 years
+850,No,Research & Development,Male,1706,0,Under 5k,0–1 years
+851,No,Sales,Female,16307,20,10k+,11+ years
+852,No,Research & Development,Male,5933,5,"5k–9,999",4–5 years
+854,No,Research & Development,Male,3424,4,Under 5k,4–5 years
+855,No,Sales,Male,4037,9,Under 5k,6–10 years
+856,No,Research & Development,Female,2559,6,Under 5k,6–10 years
+857,No,Sales,Male,6201,18,"5k–9,999",11+ years
+859,No,Sales,Male,4403,5,Under 5k,4–5 years
+861,No,Research & Development,Male,3761,5,Under 5k,4–5 years
+862,No,Sales,Female,10934,5,10k+,4–5 years
+864,No,Sales,Male,10761,5,10k+,4–5 years
+865,No,Research & Development,Female,5175,5,"5k–9,999",4–5 years
+867,No,Research & Development,Female,13826,9,10k+,6–10 years
+868,No,Sales,Male,6334,1,"5k–9,999",0–1 years
+869,No,Human Resources,Male,4936,5,Under 5k,4–5 years
+872,No,Research & Development,Male,4775,2,Under 5k,2–3 years
+874,No,Research & Development,Male,2818,3,Under 5k,2–3 years
+875,No,Research & Development,Male,2515,2,Under 5k,2–3 years
+878,No,Human Resources,Male,2342,5,Under 5k,4–5 years
+879,No,Sales,Male,4194,5,Under 5k,4–5 years
+880,No,Research & Development,Female,10685,17,10k+,11+ years
+881,Yes,Research & Development,Female,2022,10,Under 5k,6–10 years
+882,No,Research & Development,Male,2314,3,Under 5k,2–3 years
+885,No,Sales,Male,4256,5,Under 5k,4–5 years
+887,No,Research & Development,Female,3580,4,Under 5k,4–5 years
+888,No,Research & Development,Male,3162,5,Under 5k,4–5 years
+889,No,Sales,Male,6524,10,"5k–9,999",6–10 years
+893,No,Sales,Male,2899,2,Under 5k,2–3 years
+894,No,Research & Development,Female,5231,5,"5k–9,999",4–5 years
+895,No,Research & Development,Male,2356,6,Under 5k,6–10 years
+896,Yes,Sales,Female,2800,3,Under 5k,2–3 years
+897,No,Sales,Male,11836,2,10k+,2–3 years
+899,No,Research & Development,Male,10903,13,10k+,11+ years
+900,No,Sales,Female,2973,5,Under 5k,4–5 years
+901,No,Research & Development,Female,14275,12,10k+,11+ years
+902,No,Research & Development,Female,5562,5,"5k–9,999",4–5 years
+903,No,Sales,Female,4537,7,Under 5k,6–10 years
+904,No,Sales,Male,7642,10,"5k–9,999",6–10 years
+905,No,Research & Development,Male,17924,31,10k+,11+ years
+909,No,Human Resources,Female,5204,5,"5k–9,999",4–5 years
+910,No,Human Resources,Male,2277,4,Under 5k,4–5 years
+911,Yes,Research & Development,Male,2795,1,Under 5k,0–1 years
+912,No,Research & Development,Female,2532,4,Under 5k,4–5 years
+913,No,Research & Development,Male,2559,8,Under 5k,6–10 years
+916,No,Sales,Male,4908,4,Under 5k,4–5 years
+918,Yes,Research & Development,Male,2380,1,Under 5k,0–1 years
+920,No,Research & Development,Female,4765,1,Under 5k,0–1 years
+922,Yes,Sales,Female,2044,2,Under 5k,2–3 years
+923,Yes,Research & Development,Female,2693,1,Under 5k,0–1 years
+924,No,Research & Development,Male,6586,16,"5k–9,999",11+ years
+925,No,Sales,Female,3294,3,Under 5k,2–3 years
+926,Yes,Research & Development,Female,4171,3,Under 5k,2–3 years
+927,Yes,Research & Development,Female,2778,7,Under 5k,6–10 years
+930,No,Research & Development,Female,2377,2,Under 5k,2–3 years
+932,Yes,Research & Development,Male,2404,2,Under 5k,2–3 years
+933,No,Research & Development,Female,2318,1,Under 5k,0–1 years
+934,No,Research & Development,Male,2008,1,Under 5k,0–1 years
+936,No,Sales,Female,6244,5,"5k–9,999",4–5 years
+939,No,Research & Development,Male,2799,3,Under 5k,2–3 years
+940,No,Research & Development,Female,10552,6,10k+,6–10 years
+941,No,Sales,Male,2329,7,Under 5k,6–10 years
+942,No,Research & Development,Female,4014,10,Under 5k,6–10 years
+944,No,Research & Development,Female,7403,26,"5k–9,999",11+ years
+945,No,Research & Development,Male,2259,0,Under 5k,0–1 years
+947,No,Sales,Female,6932,9,"5k–9,999",6–10 years
+949,No,Research & Development,Male,4678,6,Under 5k,6–10 years
+950,No,Research & Development,Female,13582,15,10k+,11+ years
+951,No,Research & Development,Female,2332,3,Under 5k,2–3 years
+952,Yes,Sales,Male,2413,1,Under 5k,0–1 years
+954,No,Sales,Male,9705,1,"5k–9,999",0–1 years
+956,No,Sales,Male,4294,7,Under 5k,6–10 years
+957,No,Research & Development,Male,4721,18,Under 5k,11+ years
+958,No,Research & Development,Male,2519,11,Under 5k,11+ years
+959,Yes,Sales,Male,2121,1,Under 5k,0–1 years
+960,Yes,Research & Development,Male,2973,1,Under 5k,0–1 years
+961,No,Research & Development,Female,5855,9,"5k–9,999",6–10 years
+964,No,Research & Development,Male,3617,1,Under 5k,0–1 years
+966,No,Research & Development,Female,6725,8,"5k–9,999",6–10 years
+967,Yes,Sales,Male,10325,16,10k+,11+ years
+969,No,Research & Development,Female,6949,5,"5k–9,999",4–5 years
+970,Yes,Sales,Male,10609,14,10k+,11+ years
+972,No,Research & Development,Male,4447,9,Under 5k,6–10 years
+974,No,Sales,Female,2157,3,Under 5k,2–3 years
+975,No,Sales,Female,4601,5,Under 5k,4–5 years
+976,No,Research & Development,Male,17099,9,10k+,6–10 years
+977,Yes,Research & Development,Male,2479,1,Under 5k,0–1 years
+981,No,Sales,Male,14852,17,10k+,11+ years
+982,No,Sales,Male,7264,8,"5k–9,999",6–10 years
+983,No,Sales,Female,5666,5,"5k–9,999",4–5 years
+984,No,Sales,Male,7823,10,"5k–9,999",6–10 years
+985,No,Sales,Male,7880,8,"5k–9,999",6–10 years
+986,Yes,Sales,Female,13194,1,10k+,0–1 years
+987,No,Research & Development,Male,5067,19,"5k–9,999",11+ years
+990,No,Sales,Male,5079,7,"5k–9,999",6–10 years
+991,Yes,Research & Development,Male,2321,3,Under 5k,2–3 years
+992,No,Sales,Male,17444,10,10k+,6–10 years
+994,Yes,Research & Development,Female,2404,0,Under 5k,0–1 years
+995,No,Research & Development,Female,3452,3,Under 5k,2–3 years
+996,No,Research & Development,Female,2270,5,Under 5k,4–5 years
+997,No,Research & Development,Male,17399,5,10k+,4–5 years
+998,No,Research & Development,Female,5488,6,"5k–9,999",6–10 years
+999,No,Research & Development,Male,19419,18,10k+,11+ years
+1001,No,Research & Development,Female,2811,2,Under 5k,2–3 years
+1002,No,Research & Development,Male,3633,9,Under 5k,6–10 years
+1003,No,Sales,Female,4163,9,Under 5k,6–10 years
+1004,Yes,Research & Development,Female,2132,5,Under 5k,4–5 years
+1005,No,Research & Development,Male,13973,12,10k+,11+ years
+1006,No,Research & Development,Male,2684,2,Under 5k,2–3 years
+1007,No,Research & Development,Male,10845,8,10k+,6–10 years
+1009,No,Research & Development,Female,4377,4,Under 5k,4–5 years
+1010,Yes,Research & Development,Male,3743,4,Under 5k,4–5 years
+1011,No,Research & Development,Female,4148,4,Under 5k,4–5 years
+1012,No,Research & Development,Male,1051,0,Under 5k,0–1 years
+1013,No,Research & Development,Female,10739,10,10k+,6–10 years
+1014,No,Research & Development,Female,10388,16,10k+,11+ years
+1015,No,Research & Development,Female,11416,8,10k+,6–10 years
+1016,Yes,Research & Development,Female,2600,1,Under 5k,0–1 years
+1017,Yes,Research & Development,Female,2422,3,Under 5k,2–3 years
+1018,No,Research & Development,Male,5472,8,"5k–9,999",6–10 years
+1019,No,Research & Development,Male,2451,4,Under 5k,4–5 years
+1022,No,Research & Development,Male,4240,2,Under 5k,2–3 years
+1024,No,Research & Development,Male,10999,15,10k+,11+ years
+1025,No,Research & Development,Female,5003,2,"5k–9,999",2–3 years
+1026,No,Research & Development,Female,12742,21,10k+,11+ years
+1027,No,Research & Development,Female,4227,3,Under 5k,2–3 years
+1028,No,Research & Development,Male,3917,3,Under 5k,2–3 years
+1029,No,Sales,Male,18303,1,10k+,0–1 years
+1030,No,Research & Development,Male,2380,1,Under 5k,0–1 years
+1032,No,Research & Development,Female,13726,5,10k+,4–5 years
+1033,Yes,Research & Development,Female,4777,1,Under 5k,0–1 years
+1034,No,Research & Development,Male,6385,8,"5k–9,999",6–10 years
+1035,No,Research & Development,Female,19973,21,10k+,11+ years
+1036,No,Sales,Male,6861,1,"5k–9,999",0–1 years
+1037,Yes,Sales,Male,4969,2,Under 5k,2–3 years
+1038,Yes,Sales,Female,19845,32,10k+,11+ years
+1039,No,Sales,Female,13320,12,10k+,11+ years
+1040,No,Sales,Female,6347,18,"5k–9,999",11+ years
+1042,Yes,Research & Development,Female,2743,17,Under 5k,11+ years
+1043,No,Research & Development,Female,10880,21,10k+,11+ years
+1044,No,Sales,Female,2342,2,Under 5k,2–3 years
+1045,No,Sales,Female,17650,9,10k+,6–10 years
+1046,No,Research & Development,Female,4025,8,Under 5k,6–10 years
+1047,No,Sales,Male,9725,15,"5k–9,999",11+ years
+1048,No,Sales,Male,11904,6,10k+,6–10 years
+1049,No,Human Resources,Male,2177,6,Under 5k,6–10 years
+1050,No,Sales,Female,7525,15,"5k–9,999",11+ years
+1052,Yes,Research & Development,Male,4834,1,Under 5k,0–1 years
+1053,Yes,Research & Development,Male,2042,3,Under 5k,2–3 years
+1055,No,Sales,Female,2220,1,Under 5k,0–1 years
+1056,No,Sales,Male,1052,1,Under 5k,0–1 years
+1060,No,Research & Development,Male,2821,2,Under 5k,2–3 years
+1061,No,Research & Development,Male,19237,8,10k+,6–10 years
+1062,No,Research & Development,Female,4107,4,Under 5k,4–5 years
+1066,No,Sales,Male,8396,7,"5k–9,999",6–10 years
+1068,No,Research & Development,Female,2007,5,Under 5k,4–5 years
+1069,No,Research & Development,Male,19627,2,10k+,2–3 years
+1070,No,Sales,Female,10686,9,10k+,6–10 years
+1071,No,Research & Development,Female,2942,5,Under 5k,4–5 years
+1073,No,Research & Development,Female,8858,14,"5k–9,999",11+ years
+1074,No,Research & Development,Male,16756,9,10k+,6–10 years
+1076,No,Sales,Male,10798,1,10k+,0–1 years
+1077,Yes,Sales,Female,2323,2,Under 5k,2–3 years
+1079,Yes,Research & Development,Female,1416,1,Under 5k,0–1 years
+1080,No,Research & Development,Female,4615,16,Under 5k,11+ years
+1081,Yes,Research & Development,Male,2461,10,Under 5k,6–10 years
+1082,Yes,Research & Development,Male,8722,10,"5k–9,999",6–10 years
+1083,No,Research & Development,Male,3955,5,Under 5k,4–5 years
+1084,No,Research & Development,Male,9957,6,"5k–9,999",6–10 years
+1085,No,Research & Development,Female,3376,10,Under 5k,6–10 years
+1088,No,Research & Development,Female,8823,19,"5k–9,999",11+ years
+1092,No,Research & Development,Male,10322,11,10k+,11+ years
+1094,No,Research & Development,Male,4621,3,Under 5k,2–3 years
+1096,No,Research & Development,Male,10976,3,10k+,2–3 years
+1097,No,Research & Development,Female,3660,8,Under 5k,6–10 years
+1098,Yes,Human Resources,Male,10482,20,10k+,11+ years
+1099,No,Research & Development,Male,7119,3,"5k–9,999",2–3 years
+1100,Yes,Sales,Male,9582,8,"5k–9,999",6–10 years
+1101,Yes,Research & Development,Female,4508,13,Under 5k,11+ years
+1102,No,Research & Development,Male,2207,4,Under 5k,4–5 years
+1103,No,Research & Development,Male,7756,6,"5k–9,999",6–10 years
+1105,No,Sales,Female,6694,1,"5k–9,999",0–1 years
+1106,Yes,Research & Development,Male,3691,7,Under 5k,6–10 years
+1107,Yes,Research & Development,Male,2377,1,Under 5k,0–1 years
+1108,Yes,Research & Development,Male,2313,2,Under 5k,2–3 years
+1109,No,Research & Development,Male,17665,22,10k+,11+ years
+1111,Yes,Research & Development,Male,2596,1,Under 5k,0–1 years
+1113,Yes,Sales,Male,4728,0,Under 5k,0–1 years
+1114,No,Sales,Female,4302,3,Under 5k,2–3 years
+1115,No,Research & Development,Male,2979,0,Under 5k,0–1 years
+1116,No,Research & Development,Male,16885,5,10k+,4–5 years
+1117,No,Sales,Female,5593,15,"5k–9,999",11+ years
+1118,No,Research & Development,Male,10445,8,10k+,6–10 years
+1119,No,Sales,Male,8740,8,"5k–9,999",6–10 years
+1120,No,Research & Development,Female,2514,7,Under 5k,6–10 years
+1121,No,Research & Development,Female,7655,9,"5k–9,999",6–10 years
+1124,No,Sales,Male,17465,12,10k+,11+ years
+1125,No,Sales,Male,7351,1,"5k–9,999",0–1 years
+1126,No,Research & Development,Female,10820,8,10k+,6–10 years
+1127,Yes,Research & Development,Male,12169,18,10k+,11+ years
+1128,No,Research & Development,Male,19626,20,10k+,11+ years
+1131,No,Research & Development,Female,2070,2,Under 5k,2–3 years
+1132,No,Research & Development,Male,6782,5,"5k–9,999",4–5 years
+1133,No,Research & Development,Male,7779,11,"5k–9,999",11+ years
+1135,No,Sales,Male,2791,2,Under 5k,2–3 years
+1136,No,Research & Development,Male,3201,5,Under 5k,4–5 years
+1137,No,Sales,Male,4968,5,Under 5k,4–5 years
+1138,No,Sales,Male,13120,9,10k+,6–10 years
+1140,No,Research & Development,Male,4033,3,Under 5k,2–3 years
+1143,No,Research & Development,Female,3291,7,Under 5k,6–10 years
+1148,No,Research & Development,Male,4272,1,Under 5k,0–1 years
+1150,No,Research & Development,Male,5056,10,"5k–9,999",6–10 years
+1152,No,Human Resources,Male,2844,7,Under 5k,6–10 years
+1154,No,Research & Development,Male,2703,3,Under 5k,2–3 years
+1156,Yes,Research & Development,Male,1904,0,Under 5k,0–1 years
+1157,Yes,Sales,Female,8224,5,"5k–9,999",4–5 years
+1158,No,Research & Development,Male,4766,1,Under 5k,0–1 years
+1160,Yes,Research & Development,Male,2610,2,Under 5k,2–3 years
+1161,No,Research & Development,Female,5731,6,"5k–9,999",6–10 years
+1162,No,Research & Development,Male,2539,4,Under 5k,4–5 years
+1163,No,Sales,Female,5714,6,"5k–9,999",6–10 years
+1164,No,Human Resources,Male,4323,5,Under 5k,4–5 years
+1165,Yes,Sales,Female,7336,11,"5k–9,999",11+ years
+1166,No,Research & Development,Female,13499,18,10k+,11+ years
+1167,Yes,Sales,Male,13758,21,10k+,11+ years
+1171,No,Sales,Male,5155,6,"5k–9,999",6–10 years
+1172,No,Research & Development,Male,2258,8,Under 5k,6–10 years
+1173,No,Research & Development,Male,3597,4,Under 5k,4–5 years
+1175,Yes,Research & Development,Female,2515,1,Under 5k,0–1 years
+1177,No,Research & Development,Male,4420,8,Under 5k,6–10 years
+1179,No,Sales,Male,6578,10,"5k–9,999",6–10 years
+1180,No,Research & Development,Female,4422,1,Under 5k,0–1 years
+1182,No,Research & Development,Male,10274,7,10k+,6–10 years
+1184,No,Research & Development,Male,5343,13,"5k–9,999",11+ years
+1185,No,Research & Development,Male,2376,2,Under 5k,2–3 years
+1188,Yes,Sales,Female,5346,4,"5k–9,999",4–5 years
+1190,No,Sales,Female,2827,1,Under 5k,0–1 years
+1191,No,Research & Development,Female,19943,5,10k+,4–5 years
+1192,No,Research & Development,Female,3131,10,Under 5k,6–10 years
+1193,No,Research & Development,Male,2552,1,Under 5k,0–1 years
+1195,No,Research & Development,Female,4477,3,Under 5k,2–3 years
+1196,No,Research & Development,Female,6474,14,"5k–9,999",11+ years
+1198,No,Research & Development,Male,3033,2,Under 5k,2–3 years
+1200,Yes,Research & Development,Male,2936,6,Under 5k,6–10 years
+1201,No,Research & Development,Female,18606,7,10k+,6–10 years
+1202,No,Research & Development,Female,2168,5,Under 5k,4–5 years
+1203,Yes,Research & Development,Male,2853,0,Under 5k,0–1 years
+1204,No,Sales,Female,17048,26,10k+,11+ years
+1206,No,Research & Development,Male,2290,0,Under 5k,0–1 years
+1207,No,Human Resources,Male,3600,5,Under 5k,4–5 years
+1210,Yes,Research & Development,Male,2107,1,Under 5k,0–1 years
+1211,No,Sales,Male,4115,4,Under 5k,4–5 years
+1212,No,Sales,Male,4327,0,Under 5k,0–1 years
+1215,No,Research & Development,Female,17856,2,10k+,2–3 years
+1216,No,Research & Development,Male,3196,6,Under 5k,6–10 years
+1217,No,Research & Development,Male,19081,4,10k+,4–5 years
+1218,No,Sales,Male,8966,7,"5k–9,999",6–10 years
+1219,Yes,Research & Development,Female,2210,1,Under 5k,0–1 years
+1220,No,Sales,Female,4539,10,Under 5k,6–10 years
+1221,No,Research & Development,Male,2741,7,Under 5k,6–10 years
+1224,No,Research & Development,Male,3491,10,Under 5k,6–10 years
+1225,No,Research & Development,Male,4541,20,Under 5k,11+ years
+1226,No,Sales,Male,2678,2,Under 5k,2–3 years
+1228,No,Research & Development,Male,7379,6,"5k–9,999",6–10 years
+1231,No,Human Resources,Male,6272,4,"5k–9,999",4–5 years
+1233,No,Sales,Male,5220,11,"5k–9,999",11+ years
+1234,No,Research & Development,Female,2743,2,Under 5k,2–3 years
+1235,No,Research & Development,Female,4998,8,Under 5k,6–10 years
+1237,No,Research & Development,Female,10252,7,10k+,6–10 years
+1238,No,Research & Development,Male,2781,14,Under 5k,11+ years
+1239,No,Sales,Female,6852,5,"5k–9,999",4–5 years
+1240,No,Sales,Male,4950,4,Under 5k,4–5 years
+1241,No,Research & Development,Male,3579,11,Under 5k,11+ years
+1242,No,Research & Development,Female,13191,1,10k+,0–1 years
+1243,No,Sales,Female,10377,13,10k+,11+ years
+1244,No,Research & Development,Male,2235,9,Under 5k,6–10 years
+1245,No,Research & Development,Female,10502,5,10k+,4–5 years
+1246,No,Research & Development,Female,2011,10,Under 5k,6–10 years
+1248,Yes,Research & Development,Female,1859,1,Under 5k,0–1 years
+1249,No,Research & Development,Female,3760,3,Under 5k,2–3 years
+1250,No,Research & Development,Male,17779,10,10k+,6–10 years
+1251,No,Research & Development,Male,6833,6,"5k–9,999",6–10 years
+1252,No,Research & Development,Female,6812,10,"5k–9,999",6–10 years
+1254,No,Sales,Female,5171,6,"5k–9,999",6–10 years
+1255,No,Research & Development,Male,19740,8,10k+,6–10 years
+1256,No,Research & Development,Male,18711,1,10k+,0–1 years
+1257,No,Research & Development,Male,3692,11,Under 5k,11+ years
+1258,No,Research & Development,Male,2559,1,Under 5k,0–1 years
+1259,No,Research & Development,Male,2517,5,Under 5k,4–5 years
+1260,No,Research & Development,Male,6623,6,"5k–9,999",6–10 years
+1263,No,Research & Development,Male,18265,1,10k+,0–1 years
+1264,No,Research & Development,Female,16124,7,10k+,6–10 years
+1265,No,Research & Development,Female,2585,1,Under 5k,0–1 years
+1267,No,Sales,Male,18213,22,10k+,11+ years
+1268,No,Sales,Male,8380,9,"5k–9,999",6–10 years
+1269,No,Research & Development,Female,2994,1,Under 5k,0–1 years
+1270,No,Research & Development,Male,1223,1,Under 5k,0–1 years
+1273,Yes,Sales,Male,1118,1,Under 5k,0–1 years
+1275,No,Research & Development,Male,2875,8,Under 5k,6–10 years
+1277,Yes,Sales,Female,18824,24,10k+,11+ years
+1278,No,Research & Development,Male,13577,33,10k+,11+ years
+1279,Yes,Research & Development,Female,2625,2,Under 5k,2–3 years
+1280,No,Sales,Female,18789,11,10k+,11+ years
+1281,No,Sales,Female,4538,3,Under 5k,2–3 years
+1282,No,Sales,Male,19847,29,10k+,11+ years
+1283,No,Research & Development,Male,10512,9,10k+,6–10 years
+1285,No,Research & Development,Female,4444,11,Under 5k,11+ years
+1286,No,Research & Development,Male,2154,4,Under 5k,4–5 years
+1288,No,Research & Development,Male,19190,25,10k+,11+ years
+1289,No,Human Resources,Male,4490,10,Under 5k,6–10 years
+1291,No,Research & Development,Male,3506,3,Under 5k,2–3 years
+1292,No,Research & Development,Female,2372,1,Under 5k,0–1 years
+1293,No,Sales,Female,10231,21,10k+,11+ years
+1294,No,Research & Development,Female,5410,16,"5k–9,999",11+ years
+1295,Yes,Research & Development,Female,7978,10,"5k–9,999",6–10 years
+1296,No,Research & Development,Male,3867,2,Under 5k,2–3 years
+1297,No,Research & Development,Female,2838,7,Under 5k,6–10 years
+1298,No,Research & Development,Female,4695,8,Under 5k,6–10 years
+1299,Yes,Research & Development,Female,3339,7,Under 5k,6–10 years
+1301,No,Research & Development,Male,2080,3,Under 5k,2–3 years
+1303,No,Research & Development,Female,2096,2,Under 5k,2–3 years
+1304,No,Sales,Male,6209,10,"5k–9,999",6–10 years
+1306,No,Research & Development,Female,18061,0,10k+,0–1 years
+1307,No,Research & Development,Female,17123,19,10k+,11+ years
+1308,No,Research & Development,Male,2372,2,Under 5k,2–3 years
+1309,Yes,Research & Development,Male,4883,10,Under 5k,6–10 years
+1310,Yes,Research & Development,Male,3904,5,Under 5k,4–5 years
+1311,No,Research & Development,Female,4627,9,Under 5k,6–10 years
+1312,No,Research & Development,Female,7094,7,"5k–9,999",6–10 years
+1314,No,Human Resources,Female,3423,7,Under 5k,6–10 years
+1315,No,Research & Development,Female,6674,9,"5k–9,999",6–10 years
+1317,No,Research & Development,Female,16880,3,10k+,2–3 years
+1318,Yes,Sales,Male,9094,5,"5k–9,999",4–5 years
+1319,Yes,Sales,Male,8446,8,"5k–9,999",6–10 years
+1321,No,Research & Development,Female,11916,9,10k+,6–10 years
+1322,No,Research & Development,Male,4534,8,Under 5k,6–10 years
+1324,No,Sales,Female,9852,10,"5k–9,999",6–10 years
+1329,No,Sales,Male,6151,19,"5k–9,999",11+ years
+1331,Yes,Sales,Female,2302,3,Under 5k,2–3 years
+1333,Yes,Research & Development,Male,2362,3,Under 5k,2–3 years
+1334,No,Research & Development,Male,17861,20,10k+,11+ years
+1336,No,Research & Development,Female,19187,19,10k+,11+ years
+1338,No,Human Resources,Male,19717,7,10k+,6–10 years
+1340,No,Research & Development,Male,3544,4,Under 5k,4–5 years
+1344,No,Research & Development,Male,8500,9,"5k–9,999",6–10 years
+1346,No,Research & Development,Male,4661,9,Under 5k,6–10 years
+1349,No,Sales,Female,4103,9,Under 5k,6–10 years
+1350,No,Research & Development,Male,4249,9,Under 5k,6–10 years
+1352,No,Human Resources,Male,14026,33,10k+,11+ years
+1355,No,Sales,Female,6893,7,"5k–9,999",6–10 years
+1356,No,Sales,Female,6125,10,"5k–9,999",6–10 years
+1358,No,Research & Development,Male,3669,3,Under 5k,2–3 years
+1360,Yes,Research & Development,Female,10008,10,10k+,6–10 years
+1361,No,Research & Development,Male,2387,4,Under 5k,4–5 years
+1362,No,Sales,Female,4639,15,Under 5k,11+ years
+1363,No,Research & Development,Male,7898,10,"5k–9,999",6–10 years
+1364,No,Sales,Female,2534,1,Under 5k,0–1 years
+1367,No,Research & Development,Female,13142,5,10k+,4–5 years
+1368,No,Research & Development,Female,1611,0,Under 5k,0–1 years
+1369,No,Research & Development,Female,5363,9,"5k–9,999",6–10 years
+1371,No,Sales,Male,5071,6,"5k–9,999",6–10 years
+1372,Yes,Sales,Male,13695,19,10k+,11+ years
+1373,No,Research & Development,Male,13402,19,10k+,11+ years
+1374,No,Research & Development,Female,2029,5,Under 5k,4–5 years
+1375,No,Research & Development,Female,6377,12,"5k–9,999",11+ years
+1377,No,Research & Development,Male,5429,8,"5k–9,999",6–10 years
+1379,Yes,Sales,Female,2785,1,Under 5k,0–1 years
+1380,Yes,Sales,Female,4614,4,Under 5k,4–5 years
+1382,No,Research & Development,Male,2610,4,Under 5k,4–5 years
+1383,No,Research & Development,Female,6687,14,"5k–9,999",11+ years
+1387,No,Sales,Male,4724,5,Under 5k,4–5 years
+1389,Yes,Research & Development,Male,6179,10,"5k–9,999",6–10 years
+1390,No,Sales,Male,6120,5,"5k–9,999",4–5 years
+1391,No,Sales,Male,10596,4,10k+,4–5 years
+1392,No,Research & Development,Female,5467,6,"5k–9,999",6–10 years
+1394,No,Research & Development,Male,2996,6,Under 5k,6–10 years
+1395,No,Sales,Male,9998,5,"5k–9,999",4–5 years
+1396,No,Sales,Male,4078,3,Under 5k,2–3 years
+1397,No,Research & Development,Male,10920,6,10k+,6–10 years
+1399,No,Sales,Male,6232,3,"5k–9,999",2–3 years
+1401,No,Research & Development,Female,13247,5,10k+,4–5 years
+1402,No,Research & Development,Female,4081,20,Under 5k,11+ years
+1403,No,Sales,Female,5769,6,"5k–9,999",6–10 years
+1405,Yes,Research & Development,Female,2394,8,Under 5k,6–10 years
+1407,No,Research & Development,Male,3904,4,Under 5k,4–5 years
+1408,No,Human Resources,Female,16799,20,10k+,11+ years
+1409,No,Research & Development,Female,2950,5,Under 5k,4–5 years
+1411,No,Research & Development,Female,3629,3,Under 5k,2–3 years
+1412,No,Research & Development,Male,9362,2,"5k–9,999",2–3 years
+1415,No,Research & Development,Male,3229,3,Under 5k,2–3 years
+1417,No,Research & Development,Male,3578,7,Under 5k,6–10 years
+1419,No,Human Resources,Male,7988,10,"5k–9,999",6–10 years
+1420,Yes,Research & Development,Male,4284,4,Under 5k,4–5 years
+1421,Yes,Research & Development,Female,7553,8,"5k–9,999",6–10 years
+1422,No,Research & Development,Female,17328,20,10k+,11+ years
+1423,No,Research & Development,Female,19701,9,10k+,6–10 years
+1424,No,Research & Development,Male,14732,7,10k+,6–10 years
+1425,No,Sales,Female,9278,5,"5k–9,999",4–5 years
+1427,Yes,Sales,Female,1359,1,Under 5k,0–1 years
+1428,No,Sales,Female,4779,3,Under 5k,2–3 years
+1430,No,Research & Development,Female,16422,3,10k+,2–3 years
+1431,No,Research & Development,Male,2996,4,Under 5k,4–5 years
+1433,Yes,Research & Development,Female,1261,1,Under 5k,0–1 years
+1434,No,Research & Development,Male,2099,5,Under 5k,4–5 years
+1435,No,Research & Development,Male,5810,10,"5k–9,999",6–10 years
+1436,No,Sales,Female,5647,3,"5k–9,999",2–3 years
+1438,No,Research & Development,Male,3420,6,Under 5k,6–10 years
+1439,Yes,Sales,Male,4400,3,Under 5k,2–3 years
+1440,No,Research & Development,Male,3500,6,Under 5k,6–10 years
+1441,No,Research & Development,Female,2066,3,Under 5k,2–3 years
+1443,No,Research & Development,Female,17169,20,10k+,11+ years
+1445,No,Sales,Female,4162,5,Under 5k,4–5 years
+1446,No,Sales,Male,9204,4,"5k–9,999",4–5 years
+1447,No,Research & Development,Female,3294,5,Under 5k,4–5 years
+1448,No,Research & Development,Male,2127,4,Under 5k,4–5 years
+1449,No,Research & Development,Male,3975,8,Under 5k,6–10 years
+1453,No,Sales,Male,10793,13,10k+,11+ years
+1457,Yes,Sales,Male,10096,7,10k+,6–10 years
+1458,Yes,Research & Development,Female,3646,1,Under 5k,0–1 years
+1459,Yes,Research & Development,Female,7446,10,"5k–9,999",6–10 years
+1460,No,Research & Development,Male,10851,7,10k+,6–10 years
+1461,No,Human Resources,Female,2109,3,Under 5k,2–3 years
+1464,Yes,Research & Development,Male,3722,2,Under 5k,2–3 years
+1465,No,Research & Development,Male,9380,3,"5k–9,999",2–3 years
+1466,No,Sales,Male,5486,2,"5k–9,999",2–3 years
+1467,Yes,Human Resources,Female,2742,2,Under 5k,2–3 years
+1468,No,Research & Development,Male,13757,9,10k+,6–10 years
+1469,No,Sales,Male,8463,5,"5k–9,999",4–5 years
+1471,No,Research & Development,Male,3162,5,Under 5k,4–5 years
+1472,No,Research & Development,Male,16598,9,10k+,6–10 years
+1473,No,Research & Development,Male,6651,3,"5k–9,999",2–3 years
+1474,No,Research & Development,Male,2345,3,Under 5k,2–3 years
+1475,No,Research & Development,Male,3420,5,Under 5k,4–5 years
+1477,No,Sales,Male,4373,4,Under 5k,4–5 years
+1478,No,Sales,Male,4759,13,Under 5k,11+ years
+1479,No,Sales,Male,5301,2,"5k–9,999",2–3 years
+1480,No,Research & Development,Female,3673,12,Under 5k,11+ years
+1481,No,Sales,Female,4768,1,Under 5k,0–1 years
+1482,No,Research & Development,Male,1274,1,Under 5k,0–1 years
+1483,No,Research & Development,Male,4900,12,Under 5k,11+ years
+1484,No,Research & Development,Male,10466,8,10k+,6–10 years
+1485,No,Research & Development,Male,17007,14,10k+,11+ years
+1486,Yes,Sales,Male,2909,3,Under 5k,2–3 years
+1487,Yes,Sales,Female,5765,5,"5k–9,999",4–5 years
+1489,Yes,Sales,Female,4599,15,Under 5k,11+ years
+1492,No,Sales,Male,2404,1,Under 5k,0–1 years
+1494,Yes,Research & Development,Male,3172,0,Under 5k,0–1 years
+1495,No,Sales,Female,2033,1,Under 5k,0–1 years
+1496,No,Research & Development,Male,10209,2,10k+,2–3 years
+1497,No,Sales,Male,8620,10,"5k–9,999",6–10 years
+1499,No,Human Resources,Male,2064,5,Under 5k,4–5 years
+1501,No,Research & Development,Male,4035,3,Under 5k,2–3 years
+1502,No,Research & Development,Female,3838,5,Under 5k,4–5 years
+1503,No,Sales,Female,4591,5,Under 5k,4–5 years
+1504,Yes,Research & Development,Male,2561,0,Under 5k,0–1 years
+1506,No,Research & Development,Male,1563,1,Under 5k,0–1 years
+1507,No,Sales,Male,4898,4,Under 5k,4–5 years
+1509,No,Research & Development,Female,4789,3,Under 5k,2–3 years
+1513,No,Research & Development,Female,3180,3,Under 5k,2–3 years
+1514,No,Research & Development,Male,6549,8,"5k–9,999",6–10 years
+1515,No,Research & Development,Male,6388,0,"5k–9,999",0–1 years
+1516,No,Research & Development,Male,11244,5,10k+,4–5 years
+1520,No,Research & Development,Female,16032,14,10k+,11+ years
+1522,Yes,Research & Development,Male,2362,9,Under 5k,6–10 years
+1523,No,Research & Development,Male,16328,20,10k+,11+ years
+1525,No,Research & Development,Female,8376,2,"5k–9,999",2–3 years
+1527,No,Sales,Female,16606,13,10k+,11+ years
+1529,No,Research & Development,Female,8606,11,"5k–9,999",11+ years
+1533,No,Research & Development,Male,2272,4,Under 5k,4–5 years
+1534,Yes,Research & Development,Male,2018,5,Under 5k,4–5 years
+1535,No,Sales,Male,7083,10,"5k–9,999",6–10 years
+1537,Yes,Research & Development,Female,4084,7,Under 5k,6–10 years
+1539,No,Research & Development,Male,14411,32,10k+,11+ years
+1541,No,Sales,Male,2308,11,Under 5k,11+ years
+1542,No,Research & Development,Male,4841,1,Under 5k,0–1 years
+1543,No,Research & Development,Male,4285,10,Under 5k,6–10 years
+1544,No,Research & Development,Female,9715,7,"5k–9,999",6–10 years
+1545,No,Research & Development,Male,4320,5,Under 5k,4–5 years
+1546,No,Research & Development,Male,2132,5,Under 5k,4–5 years
+1547,No,Research & Development,Male,10124,20,10k+,11+ years
+1548,No,Sales,Male,5473,8,"5k–9,999",6–10 years
+1549,No,Research & Development,Male,5207,15,"5k–9,999",11+ years
+1550,No,Human Resources,Male,16437,21,10k+,11+ years
+1551,No,Research & Development,Male,2296,1,Under 5k,0–1 years
+1552,No,Research & Development,Male,4069,2,Under 5k,2–3 years
+1553,No,Research & Development,Male,7441,10,"5k–9,999",6–10 years
+1554,No,Sales,Female,2430,5,Under 5k,4–5 years
+1555,No,Research & Development,Female,5878,7,"5k–9,999",6–10 years
+1556,No,Sales,Male,2644,3,Under 5k,2–3 years
+1557,No,Sales,Female,6439,8,"5k–9,999",6–10 years
+1558,No,Research & Development,Male,2451,1,Under 5k,0–1 years
+1560,No,Sales,Male,6392,2,"5k–9,999",2–3 years
+1562,Yes,Sales,Male,9714,10,"5k–9,999",6–10 years
+1563,No,Human Resources,Male,6077,6,"5k–9,999",6–10 years
+1564,No,Research & Development,Male,2450,3,Under 5k,2–3 years
+1568,No,Sales,Male,9250,4,"5k–9,999",4–5 years
+1569,Yes,Research & Development,Female,2074,1,Under 5k,0–1 years
+1572,Yes,Research & Development,Female,10169,33,10k+,11+ years
+1573,Yes,Research & Development,Male,4855,5,Under 5k,4–5 years
+1574,No,Research & Development,Male,4087,6,Under 5k,6–10 years
+1576,No,Research & Development,Female,2367,8,Under 5k,6–10 years
+1577,No,Research & Development,Male,2972,1,Under 5k,0–1 years
+1578,No,Sales,Male,19586,36,10k+,11+ years
+1580,No,Research & Development,Male,5484,2,"5k–9,999",2–3 years
+1581,No,Research & Development,Female,2061,1,Under 5k,0–1 years
+1582,No,Sales,Male,9924,9,"5k–9,999",6–10 years
+1583,No,Sales,Female,4198,3,Under 5k,2–3 years
+1585,No,Sales,Female,6815,1,"5k–9,999",0–1 years
+1586,No,Research & Development,Male,4723,10,Under 5k,6–10 years
+1587,No,Research & Development,Female,6142,5,"5k–9,999",4–5 years
+1588,No,Sales,Male,8237,7,"5k–9,999",6–10 years
+1590,No,Research & Development,Male,8853,6,"5k–9,999",6–10 years
+1591,No,Sales,Male,19331,1,10k+,0–1 years
+1592,No,Research & Development,Male,2073,2,Under 5k,2–3 years
+1594,No,Research & Development,Male,5562,3,"5k–9,999",2–3 years
+1595,No,Research & Development,Male,19613,1,10k+,0–1 years
+1596,No,Research & Development,Male,3407,10,Under 5k,6–10 years
+1597,No,Research & Development,Male,5063,8,"5k–9,999",6–10 years
+1598,No,Sales,Female,4639,5,Under 5k,4–5 years
+1599,No,Research & Development,Male,4876,6,Under 5k,6–10 years
+1601,No,Research & Development,Male,2690,1,Under 5k,0–1 years
+1602,No,Sales,Male,17567,26,10k+,11+ years
+1604,Yes,Research & Development,Male,2408,1,Under 5k,0–1 years
+1605,No,Research & Development,Female,2814,4,Under 5k,4–5 years
+1606,No,Research & Development,Male,11245,30,10k+,11+ years
+1607,No,Research & Development,Female,3312,3,Under 5k,2–3 years
+1608,No,Research & Development,Female,19049,22,10k+,11+ years
+1609,No,Research & Development,Male,2141,6,Under 5k,6–10 years
+1611,No,Research & Development,Female,5769,10,"5k–9,999",6–10 years
+1612,No,Sales,Male,4385,10,Under 5k,6–10 years
+1613,No,Sales,Male,5332,5,"5k–9,999",4–5 years
+1614,No,Research & Development,Female,4663,3,Under 5k,2–3 years
+1615,No,Research & Development,Male,4724,9,Under 5k,6–10 years
+1617,No,Research & Development,Female,3211,9,Under 5k,6–10 years
+1618,No,Research & Development,Male,5377,7,"5k–9,999",6–10 years
+1619,No,Research & Development,Male,4066,7,Under 5k,6–10 years
+1621,No,Research & Development,Male,5208,16,"5k–9,999",11+ years
+1622,No,Research & Development,Female,4877,5,Under 5k,4–5 years
+1623,No,Research & Development,Male,3117,2,Under 5k,2–3 years
+1624,Yes,Sales,Female,1569,0,Under 5k,0–1 years
+1625,No,Human Resources,Female,19658,5,10k+,4–5 years
+1627,No,Research & Development,Male,3069,10,Under 5k,6–10 years
+1628,No,Research & Development,Female,10435,18,10k+,11+ years
+1630,No,Research & Development,Female,4148,14,Under 5k,11+ years
+1631,No,Research & Development,Male,5768,4,"5k–9,999",4–5 years
+1633,No,Research & Development,Female,5042,9,"5k–9,999",6–10 years
+1635,No,Research & Development,Female,5770,10,"5k–9,999",6–10 years
+1638,No,Research & Development,Female,7756,5,"5k–9,999",4–5 years
+1639,Yes,Sales,Male,10306,13,10k+,11+ years
+1640,No,Research & Development,Female,3936,8,Under 5k,6–10 years
+1641,No,Research & Development,Female,7945,4,"5k–9,999",4–5 years
+1642,No,Human Resources,Male,5743,10,"5k–9,999",6–10 years
+1644,No,Research & Development,Male,15202,2,10k+,2–3 years
+1645,Yes,Sales,Male,5440,2,"5k–9,999",2–3 years
+1646,No,Research & Development,Female,3760,6,Under 5k,6–10 years
+1647,No,Research & Development,Female,3517,3,Under 5k,2–3 years
+1648,No,Research & Development,Male,2580,4,Under 5k,4–5 years
+1649,Yes,Research & Development,Male,2166,4,Under 5k,4–5 years
+1650,No,Sales,Male,5869,5,"5k–9,999",4–5 years
+1651,No,Research & Development,Female,8008,3,"5k–9,999",2–3 years
+1653,No,Research & Development,Male,5206,7,"5k–9,999",6–10 years
+1654,No,Research & Development,Male,5295,5,"5k–9,999",4–5 years
+1655,No,Research & Development,Female,16413,4,10k+,4–5 years
+1656,No,Research & Development,Female,13269,14,10k+,11+ years
+1657,No,Sales,Female,2783,2,Under 5k,2–3 years
+1658,No,Research & Development,Female,5433,11,"5k–9,999",11+ years
+1659,No,Research & Development,Male,2013,4,Under 5k,4–5 years
+1661,No,Research & Development,Female,13966,15,10k+,11+ years
+1662,No,Research & Development,Female,4374,3,Under 5k,2–3 years
+1664,No,Research & Development,Male,6842,5,"5k–9,999",4–5 years
+1665,No,Research & Development,Female,17426,10,10k+,6–10 years
+1666,No,Research & Development,Male,17603,14,10k+,11+ years
+1667,Yes,Sales,Male,4581,11,Under 5k,11+ years
+1668,No,Research & Development,Male,4735,13,Under 5k,11+ years
+1669,No,Sales,Male,4187,10,Under 5k,6–10 years
+1670,No,Sales,Male,5505,6,"5k–9,999",6–10 years
+1671,No,Research & Development,Male,5470,9,"5k–9,999",6–10 years
+1673,No,Sales,Female,5476,10,"5k–9,999",6–10 years
+1674,No,Research & Development,Female,2587,2,Under 5k,2–3 years
+1675,No,Research & Development,Female,2440,4,Under 5k,4–5 years
+1676,No,Sales,Female,15972,3,10k+,2–3 years
+1677,No,Research & Development,Male,15379,8,10k+,6–10 years
+1678,No,Sales,Male,7082,2,"5k–9,999",2–3 years
+1680,No,Sales,Male,2728,2,Under 5k,2–3 years
+1681,No,Sales,Female,5368,6,"5k–9,999",6–10 years
+1682,No,Research & Development,Male,5347,3,"5k–9,999",2–3 years
+1683,No,Human Resources,Female,3195,2,Under 5k,2–3 years
+1684,Yes,Research & Development,Male,3989,5,Under 5k,4–5 years
+1687,No,Research & Development,Female,3306,0,Under 5k,0–1 years
+1689,No,Research & Development,Male,7005,4,"5k–9,999",4–5 years
+1691,Yes,Sales,Female,2655,9,Under 5k,6–10 years
+1692,Yes,Research & Development,Male,1393,1,Under 5k,0–1 years
+1693,No,Research & Development,Male,2570,7,Under 5k,6–10 years
+1694,No,Research & Development,Male,3537,4,Under 5k,4–5 years
+1696,No,Research & Development,Male,3986,15,Under 5k,11+ years
+1697,No,Research & Development,Male,10883,1,10k+,0–1 years
+1698,No,Research & Development,Male,2028,14,Under 5k,11+ years
+1700,No,Sales,Male,9525,6,"5k–9,999",6–10 years
+1701,No,Research & Development,Female,2929,10,Under 5k,6–10 years
+1702,Yes,Sales,Male,2275,3,Under 5k,2–3 years
+1703,No,Research & Development,Female,7879,8,"5k–9,999",6–10 years
+1704,No,Research & Development,Male,4930,5,Under 5k,4–5 years
+1706,No,Sales,Male,7847,10,"5k–9,999",6–10 years
+1707,No,Research & Development,Male,4401,5,Under 5k,4–5 years
+1708,No,Sales,Male,9241,10,"5k–9,999",6–10 years
+1709,No,Research & Development,Female,2974,5,Under 5k,4–5 years
+1710,No,Sales,Female,4502,13,Under 5k,11+ years
+1712,No,Research & Development,Male,10748,23,10k+,11+ years
+1714,Yes,Human Resources,Male,1555,1,Under 5k,0–1 years
+1716,Yes,Sales,Male,12936,23,10k+,11+ years
+1718,No,Research & Development,Male,2305,3,Under 5k,2–3 years
+1719,No,Research & Development,Female,16704,21,10k+,11+ years
+1720,No,Research & Development,Male,3433,5,Under 5k,4–5 years
+1721,No,Research & Development,Male,3477,5,Under 5k,4–5 years
+1722,No,Human Resources,Male,6430,3,"5k–9,999",2–3 years
+1724,No,Research & Development,Female,6516,1,"5k–9,999",0–1 years
+1725,No,Research & Development,Male,3907,6,Under 5k,6–10 years
+1727,No,Research & Development,Male,5562,10,"5k–9,999",6–10 years
+1728,No,Research & Development,Male,6883,7,"5k–9,999",6–10 years
+1729,No,Research & Development,Male,2862,10,Under 5k,6–10 years
+1731,No,Sales,Male,4978,1,Under 5k,0–1 years
+1732,No,Sales,Male,10368,10,10k+,6–10 years
+1733,Yes,Sales,Male,6134,2,"5k–9,999",2–3 years
+1734,Yes,Sales,Male,6735,0,"5k–9,999",0–1 years
+1735,No,Research & Development,Female,3295,3,Under 5k,2–3 years
+1736,No,Research & Development,Female,5238,5,"5k–9,999",4–5 years
+1737,No,Research & Development,Male,6472,9,"5k–9,999",6–10 years
+1739,No,Sales,Male,9610,4,"5k–9,999",4–5 years
+1740,No,Sales,Male,19833,21,10k+,11+ years
+1744,No,Human Resources,Female,9756,5,"5k–9,999",4–5 years
+1745,No,Research & Development,Female,4968,9,Under 5k,6–10 years
+1746,No,Human Resources,Male,2145,2,Under 5k,2–3 years
+1747,Yes,Human Resources,Female,2180,4,Under 5k,4–5 years
+1749,No,Sales,Male,8346,5,"5k–9,999",4–5 years
+1751,No,Research & Development,Female,3445,6,Under 5k,6–10 years
+1752,Yes,Sales,Female,2760,2,Under 5k,2–3 years
+1753,No,Research & Development,Male,6294,3,"5k–9,999",2–3 years
+1754,No,Sales,Male,7140,7,"5k–9,999",6–10 years
+1755,No,Research & Development,Male,2932,5,Under 5k,4–5 years
+1756,No,Sales,Female,5147,11,"5k–9,999",11+ years
+1757,No,Sales,Female,4507,5,Under 5k,4–5 years
+1758,Yes,Sales,Female,8564,0,"5k–9,999",0–1 years
+1760,No,Research & Development,Female,2468,6,Under 5k,6–10 years
+1761,Yes,Sales,Male,8161,1,"5k–9,999",0–1 years
+1762,No,Research & Development,Female,2109,1,Under 5k,0–1 years
+1763,No,Research & Development,Male,5294,7,"5k–9,999",6–10 years
+1764,No,Research & Development,Male,2718,7,Under 5k,6–10 years
+1766,No,Research & Development,Male,5811,1,"5k–9,999",0–1 years
+1767,Yes,Research & Development,Male,2437,1,Under 5k,0–1 years
+1768,No,Research & Development,Male,2766,5,Under 5k,4–5 years
+1770,No,Research & Development,Male,19038,1,10k+,0–1 years
+1771,No,Research & Development,Male,3055,9,Under 5k,6–10 years
+1772,No,Research & Development,Male,2289,5,Under 5k,4–5 years
+1774,No,Sales,Male,4001,15,Under 5k,11+ years
+1775,No,Research & Development,Female,12965,3,10k+,2–3 years
+1778,No,Human Resources,Male,3539,9,Under 5k,6–10 years
+1779,No,Sales,Female,6029,2,"5k–9,999",2–3 years
+1780,Yes,Sales,Male,2679,1,Under 5k,0–1 years
+1782,No,Research & Development,Female,3702,5,Under 5k,4–5 years
+1783,Yes,Research & Development,Female,2398,1,Under 5k,0–1 years
+1784,No,Sales,Female,5468,12,"5k–9,999",11+ years
+1786,No,Research & Development,Female,13116,2,10k+,2–3 years
+1787,No,Sales,Male,4189,5,Under 5k,4–5 years
+1789,No,Research & Development,Male,19328,2,10k+,2–3 years
+1790,No,Research & Development,Male,8321,12,"5k–9,999",11+ years
+1792,Yes,Research & Development,Male,2342,5,Under 5k,4–5 years
+1794,No,Human Resources,Male,4071,10,Under 5k,6–10 years
+1797,Yes,Sales,Male,5813,10,"5k–9,999",6–10 years
+1798,No,Research & Development,Male,3143,10,Under 5k,6–10 years
+1799,No,Research & Development,Male,2044,5,Under 5k,4–5 years
+1800,No,Research & Development,Male,13464,4,10k+,4–5 years
+1801,No,Sales,Male,7991,2,"5k–9,999",2–3 years
+1802,No,Research & Development,Female,3377,4,Under 5k,4–5 years
+1803,No,Research & Development,Male,5538,0,"5k–9,999",0–1 years
+1804,No,Research & Development,Male,5762,7,"5k–9,999",6–10 years
+1805,No,Human Resources,Male,2592,11,Under 5k,11+ years
+1807,Yes,Research & Development,Male,5346,7,"5k–9,999",6–10 years
+1809,Yes,Research & Development,Male,4213,10,Under 5k,6–10 years
+1812,No,Sales,Male,4127,2,Under 5k,2–3 years
+1813,No,Research & Development,Male,2438,3,Under 5k,2–3 years
+1814,No,Research & Development,Male,6870,3,"5k–9,999",2–3 years
+1815,No,Sales,Female,10447,22,10k+,11+ years
+1816,No,Research & Development,Female,9667,7,"5k–9,999",6–10 years
+1818,Yes,Human Resources,Female,2148,5,Under 5k,4–5 years
+1821,Yes,Research & Development,Female,8926,9,"5k–9,999",6–10 years
+1822,No,Research & Development,Female,6513,5,"5k–9,999",4–5 years
+1823,No,Sales,Male,6799,10,"5k–9,999",6–10 years
+1824,No,Sales,Male,16291,16,10k+,11+ years
+1826,No,Research & Development,Male,2705,5,Under 5k,4–5 years
+1827,No,Research & Development,Female,10333,22,10k+,11+ years
+1829,No,Research & Development,Female,4448,7,Under 5k,6–10 years
+1830,No,Research & Development,Female,6854,7,"5k–9,999",6–10 years
+1833,No,Sales,Female,9637,3,"5k–9,999",2–3 years
+1834,No,Research & Development,Female,3591,3,Under 5k,2–3 years
+1835,No,Sales,Female,5405,4,"5k–9,999",4–5 years
+1836,No,Sales,Male,4684,5,Under 5k,4–5 years
+1837,No,Research & Development,Male,15787,2,10k+,2–3 years
+1839,No,Research & Development,Female,1514,0,Under 5k,0–1 years
+1842,Yes,Human Resources,Male,2956,1,Under 5k,0–1 years
+1844,Yes,Human Resources,Male,2335,2,Under 5k,2–3 years
+1845,No,Sales,Female,5154,8,"5k–9,999",6–10 years
+1847,No,Research & Development,Female,6962,1,"5k–9,999",0–1 years
+1849,No,Sales,Male,5675,7,"5k–9,999",6–10 years
+1850,No,Research & Development,Female,2379,5,Under 5k,4–5 years
+1852,No,Research & Development,Male,3812,11,Under 5k,11+ years
+1853,No,Sales,Male,4648,0,Under 5k,0–1 years
+1854,No,Research & Development,Male,2936,6,Under 5k,6–10 years
+1856,No,Research & Development,Female,2105,2,Under 5k,2–3 years
+1857,No,Research & Development,Male,8578,9,"5k–9,999",6–10 years
+1858,No,Human Resources,Male,2706,3,Under 5k,2–3 years
+1859,No,Research & Development,Male,6384,7,"5k–9,999",6–10 years
+1860,No,Research & Development,Male,3968,0,Under 5k,0–1 years
+1862,Yes,Sales,Male,9907,2,"5k–9,999",2–3 years
+1863,No,Sales,Female,13225,19,10k+,11+ years
+1864,No,Sales,Female,3540,9,Under 5k,6–10 years
+1865,No,Human Resources,Male,2804,1,Under 5k,0–1 years
+1866,No,Research & Development,Female,19392,16,10k+,11+ years
+1867,No,Research & Development,Male,19665,22,10k+,11+ years
+1868,Yes,Research & Development,Male,2439,1,Under 5k,0–1 years
+1869,Yes,Sales,Female,7314,8,"5k–9,999",6–10 years
+1870,No,Research & Development,Female,4774,7,Under 5k,6–10 years
+1871,No,Research & Development,Male,3902,2,Under 5k,2–3 years
+1873,No,Research & Development,Male,2662,5,Under 5k,4–5 years
+1875,No,Sales,Female,2856,1,Under 5k,0–1 years
+1876,Yes,Sales,Male,1081,1,Under 5k,0–1 years
+1878,Yes,Research & Development,Male,2472,1,Under 5k,0–1 years
+1880,No,Sales,Female,5673,10,"5k–9,999",6–10 years
+1881,No,Research & Development,Male,4197,10,Under 5k,6–10 years
+1882,No,Sales,Male,9713,5,"5k–9,999",4–5 years
+1883,No,Research & Development,Male,2062,3,Under 5k,2–3 years
+1885,No,Research & Development,Male,4284,5,Under 5k,4–5 years
+1886,No,Research & Development,Female,4788,3,Under 5k,2–3 years
+1888,No,Research & Development,Female,5906,9,"5k–9,999",6–10 years
+1890,No,Human Resources,Male,3886,10,Under 5k,6–10 years
+1892,No,Research & Development,Male,16823,19,10k+,11+ years
+1893,No,Research & Development,Female,2933,1,Under 5k,0–1 years
+1898,No,Sales,Female,6500,8,"5k–9,999",6–10 years
+1900,No,Research & Development,Female,17174,22,10k+,11+ years
+1903,No,Research & Development,Male,5033,2,"5k–9,999",2–3 years
+1905,Yes,Research & Development,Male,2307,5,Under 5k,4–5 years
+1907,Yes,Research & Development,Male,2587,4,Under 5k,4–5 years
+1908,No,Sales,Male,5507,4,"5k–9,999",4–5 years
+1909,No,Sales,Female,4393,5,Under 5k,4–5 years
+1911,No,Research & Development,Male,13348,13,10k+,11+ years
+1912,No,Sales,Female,6583,5,"5k–9,999",4–5 years
+1915,No,Sales,Female,8103,4,"5k–9,999",4–5 years
+1916,No,Research & Development,Female,3978,2,Under 5k,2–3 years
+1918,No,Research & Development,Male,2544,7,Under 5k,6–10 years
+1922,No,Research & Development,Male,5399,4,"5k–9,999",4–5 years
+1924,No,Sales,Male,5487,10,"5k–9,999",6–10 years
+1927,No,Sales,Male,6834,7,"5k–9,999",6–10 years
+1928,Yes,Sales,Male,1091,1,Under 5k,0–1 years
+1929,No,Sales,Female,5736,3,"5k–9,999",2–3 years
+1931,No,Research & Development,Male,2226,5,Under 5k,4–5 years
+1932,No,Research & Development,Male,5747,15,"5k–9,999",11+ years
+1933,Yes,Sales,Female,9854,2,"5k–9,999",2–3 years
+1934,No,Research & Development,Male,5467,8,"5k–9,999",6–10 years
+1935,No,Sales,Female,5380,0,"5k–9,999",0–1 years
+1936,No,Research & Development,Male,5151,10,"5k–9,999",6–10 years
+1937,No,Research & Development,Female,2133,20,Under 5k,11+ years
+1938,No,Sales,Female,17875,1,10k+,0–1 years
+1939,Yes,Research & Development,Female,2432,4,Under 5k,4–5 years
+1940,No,Research & Development,Male,4771,5,Under 5k,4–5 years
+1941,No,Research & Development,Male,19161,5,10k+,4–5 years
+1943,No,Sales,Male,5087,0,"5k–9,999",0–1 years
+1944,Yes,Human Resources,Female,2863,1,Under 5k,0–1 years
+1945,No,Sales,Male,5561,5,"5k–9,999",4–5 years
+1947,No,Research & Development,Male,2144,5,Under 5k,4–5 years
+1948,No,Research & Development,Male,3065,4,Under 5k,4–5 years
+1949,No,Research & Development,Male,2810,5,Under 5k,4–5 years
+1950,No,Sales,Male,9888,14,"5k–9,999",11+ years
+1951,No,Sales,Male,8628,8,"5k–9,999",6–10 years
+1952,No,Research & Development,Male,2867,7,Under 5k,6–10 years
+1954,No,Research & Development,Male,5373,5,"5k–9,999",4–5 years
+1955,No,Research & Development,Female,6667,5,"5k–9,999",4–5 years
+1956,No,Research & Development,Male,5003,10,"5k–9,999",6–10 years
+1960,Yes,Research & Development,Male,2367,4,Under 5k,4–5 years
+1961,No,Sales,Male,2858,1,Under 5k,0–1 years
+1962,No,Sales,Female,5204,10,"5k–9,999",6–10 years
+1965,No,Sales,Male,4105,7,Under 5k,6–10 years
+1966,No,Research & Development,Male,9679,1,"5k–9,999",0–1 years
+1967,Yes,Sales,Male,5617,10,"5k–9,999",6–10 years
+1968,Yes,Sales,Male,10448,2,10k+,2–3 years
+1969,No,Research & Development,Female,2897,4,Under 5k,4–5 years
+1970,No,Research & Development,Male,5968,9,"5k–9,999",6–10 years
+1971,No,Research & Development,Male,7510,10,"5k–9,999",6–10 years
+1972,No,Human Resources,Male,2991,6,Under 5k,6–10 years
+1973,No,Human Resources,Male,19636,10,10k+,6–10 years
+1974,No,Research & Development,Female,1129,1,Under 5k,0–1 years
+1975,No,Sales,Male,13341,20,10k+,11+ years
+1976,No,Research & Development,Male,4332,20,Under 5k,11+ years
+1979,No,Research & Development,Female,11031,11,10k+,11+ years
+1980,No,Research & Development,Female,4440,5,Under 5k,4–5 years
+1981,No,Research & Development,Male,4617,4,Under 5k,4–5 years
+1982,No,Research & Development,Male,2647,5,Under 5k,4–5 years
+1985,No,Research & Development,Female,6323,10,"5k–9,999",6–10 years
+1986,No,Sales,Female,5677,11,"5k–9,999",11+ years
+1987,No,Human Resources,Female,2187,2,Under 5k,2–3 years
+1989,No,Research & Development,Male,3748,12,Under 5k,11+ years
+1992,No,Research & Development,Male,3977,2,Under 5k,2–3 years
+1993,No,Research & Development,Male,8633,17,"5k–9,999",11+ years
+1994,No,Research & Development,Male,2008,1,Under 5k,0–1 years
+1995,No,Sales,Male,4440,15,Under 5k,11+ years
+1996,No,Sales,Male,3067,2,Under 5k,2–3 years
+1997,No,Research & Development,Male,5321,8,"5k–9,999",6–10 years
+1998,No,Research & Development,Male,5410,4,"5k–9,999",4–5 years
+1999,No,Research & Development,Male,2782,5,Under 5k,4–5 years
+2000,No,Research & Development,Female,11957,13,10k+,11+ years
+2003,No,Research & Development,Male,2660,2,Under 5k,2–3 years
+2007,No,Research & Development,Male,3375,3,Under 5k,2–3 years
+2008,No,Research & Development,Male,5098,10,"5k–9,999",6–10 years
+2009,No,Research & Development,Female,4878,9,Under 5k,6–10 years
+2010,No,Research & Development,Female,2837,6,Under 5k,6–10 years
+2012,No,Research & Development,Male,2406,1,Under 5k,0–1 years
+2013,No,Sales,Male,2269,2,Under 5k,2–3 years
+2014,No,Research & Development,Male,4108,7,Under 5k,6–10 years
+2015,No,Research & Development,Female,13206,18,10k+,11+ years
+2016,No,Sales,Female,10422,14,10k+,11+ years
+2017,No,Research & Development,Female,13744,16,10k+,11+ years
+2018,No,Sales,Female,4907,5,Under 5k,4–5 years
+2019,No,Sales,Male,3482,9,Under 5k,6–10 years
+2020,No,Research & Development,Male,2436,4,Under 5k,4–5 years
+2021,No,Sales,Male,2380,2,Under 5k,2–3 years
+2022,No,Research & Development,Male,19431,6,10k+,6–10 years
+2023,Yes,Sales,Male,1790,1,Under 5k,0–1 years
+2024,No,Sales,Female,7644,9,"5k–9,999",6–10 years
+2025,No,Research & Development,Female,5131,4,"5k–9,999",4–5 years
+2026,No,Research & Development,Male,6306,13,"5k–9,999",11+ years
+2027,Yes,Research & Development,Male,4787,2,Under 5k,2–3 years
+2031,No,Research & Development,Male,18880,22,10k+,11+ years
+2032,Yes,Research & Development,Male,2339,10,Under 5k,6–10 years
+2034,No,Research & Development,Female,13570,20,10k+,11+ years
+2035,No,Sales,Female,6712,8,"5k–9,999",6–10 years
+2036,No,Sales,Male,5406,15,"5k–9,999",11+ years
+2037,No,Sales,Male,8938,5,"5k–9,999",4–5 years
+2038,No,Research & Development,Male,2439,4,Under 5k,4–5 years
+2040,No,Human Resources,Female,8837,9,"5k–9,999",6–10 years
+2041,No,Sales,Female,5343,10,"5k–9,999",6–10 years
+2044,Yes,Sales,Male,6728,6,"5k–9,999",6–10 years
+2045,No,Sales,Female,6652,6,"5k–9,999",6–10 years
+2046,No,Sales,Female,4850,5,Under 5k,4–5 years
+2048,No,Research & Development,Male,2809,2,Under 5k,2–3 years
+2049,No,Research & Development,Male,5689,10,"5k–9,999",6–10 years
+2051,No,Research & Development,Female,2001,5,Under 5k,4–5 years
+2052,No,Research & Development,Female,2977,4,Under 5k,4–5 years
+2053,No,Research & Development,Male,4025,4,Under 5k,4–5 years
+2054,No,Research & Development,Female,3785,5,Under 5k,4–5 years
+2055,Yes,Sales,Male,10854,3,10k+,2–3 years
+2056,No,Sales,Female,12031,20,10k+,11+ years
+2057,No,Research & Development,Male,9936,9,"5k–9,999",6–10 years
+2060,No,Sales,Female,2966,4,Under 5k,4–5 years
+2061,No,Research & Development,Male,2571,5,Under 5k,4–5 years
+2062,No,Research & Development,Male,9991,7,"5k–9,999",6–10 years
+2064,No,Research & Development,Male,6142,6,"5k–9,999",6–10 years
+2065,No,Sales,Male,5390,9,"5k–9,999",6–10 years
+2068,No,Research & Development,Male,4404,4,Under 5k,4–5 years

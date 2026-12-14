@@ -1,0 +1,2 @@
+employees,leavers,attrition_rate,missing_tenure,salary_iqr_outliers,salary_iqr_low,salary_iqr_high
+1470,237,0.16122448979591836,0,114,-5291.0,16581.0

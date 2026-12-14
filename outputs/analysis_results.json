@@ -1,0 +1,110 @@
+{
+  "overall": {
+    "employees": 1470.0,
+    "leavers": 237.0,
+    "attrition_rate": 0.16122448979591836,
+    "missing_tenure": 0.0,
+    "salary_iqr_outliers": 114.0,
+    "salary_iqr_low": -5291.0,
+    "salary_iqr_high": 16581.0
+  },
+  "department": [
+    {
+      "Department": "Research & Development",
+      "employees": 961,
+      "leavers": 133,
+      "avg_monthly_income": 6281.252861602497,
+      "attrition_rate": 0.1383975026014568
+    },
+    {
+      "Department": "Human Resources",
+      "employees": 63,
+      "leavers": 12,
+      "avg_monthly_income": 6654.507936507936,
+      "attrition_rate": 0.19047619047619047
+    },
+    {
+      "Department": "Sales",
+      "employees": 446,
+      "leavers": 92,
+      "avg_monthly_income": 6959.17264573991,
+      "attrition_rate": 0.2062780269058296
+    }
+  ],
+  "tenure": [
+    {
+      "TenureBand": "0\u20131 years",
+      "employees": 215,
+      "leavers": 75,
+      "avg_monthly_income": 4565.102325581395,
+      "attrition_rate": 0.3488372093023256
+    },
+    {
+      "TenureBand": "2\u20133 years",
+      "employees": 255,
+      "leavers": 47,
+      "avg_monthly_income": 5016.501960784314,
+      "attrition_rate": 0.1843137254901961
+    },
+    {
+      "TenureBand": "4\u20135 years",
+      "employees": 306,
+      "leavers": 40,
+      "avg_monthly_income": 5484.480392156863,
+      "attrition_rate": 0.13071895424836602
+    },
+    {
+      "TenureBand": "6\u201310 years",
+      "employees": 448,
+      "leavers": 55,
+      "avg_monthly_income": 6567.370535714285,
+      "attrition_rate": 0.12276785714285714
+    },
+    {
+      "TenureBand": "11+ years",
+      "employees": 246,
+      "leavers": 20,
+      "avg_monthly_income": 10886.873983739837,
+      "attrition_rate": 0.08130081300813008
+    }
+  ],
+  "salary": [
+    {
+      "SalaryBand": "Under 5k",
+      "employees": 749,
+      "leavers": 163,
+      "avg_monthly_income": 3189.551401869159,
+      "attrition_rate": 0.21762349799732977
+    },
+    {
+      "SalaryBand": "5k\u20139,999",
+      "employees": 440,
+      "leavers": 49,
+      "avg_monthly_income": 6827.611363636363,
+      "attrition_rate": 0.11136363636363636
+    },
+    {
+      "SalaryBand": "10k+",
+      "employees": 281,
+      "leavers": 25,
+      "avg_monthly_income": 14826.284697508896,
+      "attrition_rate": 0.08896797153024912
+    }
+  ],
+  "gender": [
+    {
+      "Gender": "Female",
+      "employees": 588,
+      "leavers": 87,
+      "avg_monthly_income": 6686.566326530612,
+      "attrition_rate": 0.14795918367346939
+    },
+    {
+      "Gender": "Male",
+      "employees": 882,
+      "leavers": 150,
+      "avg_monthly_income": 6380.507936507936,
+      "attrition_rate": 0.17006802721088435
+    }
+  ]
+}

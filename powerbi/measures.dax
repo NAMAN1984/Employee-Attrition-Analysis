@@ -1,0 +1,11 @@
+-- In Power BI, use the table name 'employee_attrition'.
+Employees = DISTINCTCOUNT(employee_attrition[EmployeeNumber])
+
+Leavers = CALCULATE([Employees], employee_attrition[Attrition] = "Yes")
+
+Attrition Rate = DIVIDE([Leavers], [Employees], 0)
+
+Average Monthly Income = AVERAGE(employee_attrition[MonthlyIncome])
+
+-- Use as chart values on Department, TenureBand, and SalaryBand axes.
+Attrition Rate Label = FORMAT([Attrition Rate], "0.0%")
